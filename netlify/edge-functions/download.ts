@@ -1,10 +1,10 @@
-import { getStore } from "@netlify/blobs";
-import type { Config } from "@netlify/edge-functions";
+import { readDeliverable } from "../../src/server/blobs-download";
 import { downloadErrorDocument, downloadResponse } from "../../src/server/download";
 
 // Serverless Functions cap a streamed response at 20 MB and stop after 60 seconds.
-// Edge Functions do not publish a response-body cap. Waiting on this stream does not
-// count toward the 50 ms CPU limit, and the body is the blob stream, not a buffer.
+// Edge Functions do not publish a response-body cap. This file does not import
+// @netlify/blobs: that package fails the edge bundler. The runtime injects
+// NETLIFY_BLOBS_CONTEXT, and the zip is streamed from that edge URL.
 export default async (req: Request) => {
   if (req.method !== "GET") return new Response("Method not allowed.", { status: 405 });
   const secret = Netlify.env.get("DOWNLOAD_SIGNING_SECRET");
@@ -15,17 +15,13 @@ export default async (req: Request) => {
     const response = await downloadResponse(token, {
       secret,
       getBlob: async (key) => {
-        const store = getStore("deliverables");
-        const result = await store.getWithMetadata(key, { type: "stream" });
-        if (!result || !result.data) return null;
-        const metadata = result.metadata || {};
-        const bytes = Number(metadata.bytes || 0);
-        const filename = typeof metadata.filename === "string" ? metadata.filename : undefined;
-        return { stream: result.data as ReadableStream, bytes, filename };
+        const globalContext = (globalThis as { netlifyBlobsContext?: unknown }).netlifyBlobsContext;
+        const raw = typeof globalContext === "string" && globalContext ? globalContext : Netlify.env.get("NETLIFY_BLOBS_CONTEXT");
+        return readDeliverable(raw, key);
       },
     });
     if (acceptsHtml && response.status >= 400) {
-      const payload = (await response.clone().json().catch(() => null)) as { error?: string } | null;
+      const payload = (await response.json().catch(() => null)) as { error?: string } | null;
       return downloadErrorDocument(payload?.error || "Download unavailable.", response.status);
     }
     return response;
@@ -40,7 +36,7 @@ export default async (req: Request) => {
   }
 };
 
-export const config: Config = {
+export const config = {
   path: "/api/download",
-  method: "GET",
+  method: "GET" as const,
 };
