@@ -1,0 +1,2425 @@
+[
+  {
+    "id": "gid://shopify/Product/9011686506550",
+    "title": "Pastel Waves Wallpaper Pack",
+    "handle": "soft-waves-wallpaper-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [],
+    "created_at": "2026-07-18T01:21:44Z",
+    "published_at": "2026-07-18T01:21:45Z",
+    "updated_at": "2026-11-29T18:42:20Z",
+    "description_html": "<p><span>Some wallpapers demand attention. This pack does the opposite. Each design is built from soft, overlapping waves rendered in a paper-cut style, with subtle texture and warm tones that stay easy on the eyes from morning to night. The muted palette sits quietly behind your apps and widgets instead of competing with them, and the flowing shapes give your home screen a sense of depth without any visual noise.</span></p>\n<p><span>What you get:</span></p>\n<ul>\n<li><span>10 desktop wallpapers</span></li>\n<li><span>Desktop 4k and 6k resolution</span></li>\n<li>\n<span>10 mobile wallpapers</span><span></span>\n</li>\n</ul>\n<p> </p>\n<h6><span>Digital download</span></h6>\n<h6>\n<span>This is a digital product. No physical item will be shipped.<br><br></span><span>After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.</span>\n</h6>\n<h6><span>Colors may appear slightly different depending on your display settings.</span></h6>\n<h6><span>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span></h6>",
+    "description_plain": "Some wallpapers demand attention. This pack does the opposite. Each design is built from soft, overlapping waves rendered in a paper-cut style, with subtle texture and warm tones that stay easy on the eyes from morning to night. The muted palette sits quietly behind your apps and widgets instead of competing with them, and the flowing shapes give your home screen a sense of depth without any visual noise. What you get: 10 desktop wallpapers Desktop 4k and 6k resolution 10 mobile wallpapers Digital download This is a digital product. No physical item will be shipped.After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings. Colors may appear slightly different depending on your display settings. For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "4.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Pastel Waves Wallpaper Pack | 4K Desktop & Mobile",
+      "meta_description": "Soft, paper-cut wave designs in warm, muted tones. 10 desktop wallpapers in 4K/6K plus 10 mobile wallpapers. Instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319326322742",
+        "title": "Home page",
+        "handle": "frontpage"
+      },
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Desktop_thumbnail_dark.jpg?v=1785526293",
+        "alt": "Dark desktop thumbnail of the Pastel Waves wallpaper pack with soft paper-cut wave layers",
+        "width": 1920,
+        "height": 1920,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 153120,
+        "original_filename": "Desktop_thumbnail_dark.jpg",
+        "local_filename": "01-Desktop_thumbnail_dark.jpg",
+        "media_id": "gid://shopify/MediaImage/31790025015350",
+        "downloaded_bytes": 153120,
+        "local_path": "images/soft-waves-wallpaper-pack/01-Desktop_thumbnail_dark.jpg"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/mac_monitor_wavy.png?v=1784337665",
+        "alt": "Desktop monitor mockup displaying Pastel Waves wallpaper in a muted paper-cut wave design",
+        "width": 2400,
+        "height": 1341,
+        "mime_type": "image/png",
+        "file_size_bytes": 4679729,
+        "original_filename": "mac_monitor_wavy.png",
+        "local_filename": "02-mac_monitor_wavy.png",
+        "media_id": "gid://shopify/MediaImage/31630773321782",
+        "downloaded_bytes": 4679729,
+        "local_path": "images/soft-waves-wallpaper-pack/02-mac_monitor_wavy.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Mobile_Wallpaper.jpg?v=1785474170",
+        "alt": "iPhone mockup showing Pastel Waves wallpaper with dusty rose, grey, and navy layered waves",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 86226,
+        "original_filename": "Mobile_Wallpaper.jpg",
+        "local_filename": "03-Mobile_Wallpaper.jpg",
+        "media_id": "gid://shopify/MediaImage/31781831573558",
+        "downloaded_bytes": 86226,
+        "local_path": "images/soft-waves-wallpaper-pack/03-Mobile_Wallpaper.jpg"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Mobile_Wallpaper_Light.jpg?v=1785474321",
+        "alt": "iPhone mockup showing a lighter colourway of the Pastel Waves mobile wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 87287,
+        "original_filename": "Mobile_Wallpaper_Light.jpg",
+        "local_filename": "04-Mobile_Wallpaper_Light.jpg",
+        "media_id": "gid://shopify/MediaImage/31781845139510",
+        "downloaded_bytes": 87287,
+        "local_path": "images/soft-waves-wallpaper-pack/04-Mobile_Wallpaper_Light.jpg"
+      },
+      {
+        "position": 5,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/MobileThumbnail.webp?v=1785370903",
+        "alt": "Thumbnail of the Pastel Waves mobile wallpaper pack",
+        "width": 2400,
+        "height": 2400,
+        "mime_type": "image/webp",
+        "file_size_bytes": 278466,
+        "original_filename": "MobileThumbnail.webp",
+        "local_filename": "05-MobileThumbnail.webp",
+        "media_id": "gid://shopify/MediaImage/31759400566838",
+        "downloaded_bytes": 278466,
+        "local_path": "images/soft-waves-wallpaper-pack/05-MobileThumbnail.webp"
+      },
+      {
+        "position": 6,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/DesktopThumbnail.jpg?v=1785370893",
+        "alt": "Thumbnail of the Pastel Waves desktop wallpaper pack",
+        "width": 2400,
+        "height": 2400,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 262861,
+        "original_filename": "DesktopThumbnail.jpg",
+        "local_filename": "06-DesktopThumbnail.jpg",
+        "media_id": "gid://shopify/MediaImage/31759397748790",
+        "downloaded_bytes": 262861,
+        "local_path": "images/soft-waves-wallpaper-pack/06-DesktopThumbnail.jpg"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/46920132657206",
+        "title": "Default Title",
+        "sku": null,
+        "price": "4.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "label": "4k",
+        "source": "description"
+      },
+      {
+        "label": "6k",
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "desktop",
+      "mobile"
+    ],
+    "file_formats": [],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "wallpaper-theme",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/232125038646\"]",
+        "references": [
+          "Abstract"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Pastel Waves Wallpaper Pack | 4K Desktop & Mobile"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "Soft, paper-cut wave designs in warm, muted tones. 10 desktop wallpapers in 4K/6K plus 10 mobile wallpapers. Instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "pastel_waves_wallpaper_pack.zip",
+      "bytes": 52149649
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9083633336374",
+    "title": "Quiet Escape Wallpaper Pack",
+    "handle": "quiet-escape-wallpaper-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [],
+    "created_at": "2026-08-01T01:50:48Z",
+    "published_at": "2026-08-01T01:50:49Z",
+    "updated_at": "2026-11-29T19:35:36Z",
+    "description_html": "<p><span>Bring a calm, refined look to every screen with the Quiet Escape Wallpaper Pack—a collection of ten minimalist wallpapers featuring overlapping diagonal forms, soft shadows, tactile paper-like textures, and carefully coordinated colour palettes. <meta charset=\"utf-8\"></span></p>\n<p><span>Designed with restrained colours, subtle texture, and gentle dimensional shadows, these wallpapers add visual depth without making your home screen or desktop feel cluttered.</span></p>\n<p><span>Each design is available in desktop and mobile formats, making it easy to create a consistent aesthetic across your computer and phone.<br><br><meta charset=\"utf-8\"></span></p>\n<h2><span>What’s included:</span></h2>\n<ul>\n<li>\n<p><span></span><span>30 high-resolution wallpaper files</span></p>\n</li>\n<li>\n<p><span>Desktop 4K and 6K</span><span></span></p>\n</li>\n<li>\n<p><span>iPhone: 1290 × 2796 px</span></p>\n</li>\n<li>\n<p><span>High-quality PNG format</span></p>\n</li>\n</ul>\n<p><span></span><br></p>\n<h6></h6>\n<h6>\n<span>This is a digital product. No physical item will be shipped.<br></span><span>After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.</span><span>Colors may appear slightly different depending on your display settings.</span><span>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span>\n</h6>",
+    "description_plain": "Bring a calm, refined look to every screen with the Quiet Escape Wallpaper Pack—a collection of ten minimalist wallpapers featuring overlapping diagonal forms, soft shadows, tactile paper-like textures, and carefully coordinated colour palettes. Designed with restrained colours, subtle texture, and gentle dimensional shadows, these wallpapers add visual depth without making your home screen or desktop feel cluttered. Each design is available in desktop and mobile formats, making it easy to create a consistent aesthetic across your computer and phone. What’s included: 30 high-resolution wallpaper files Desktop 4K and 6K iPhone: 1290 × 2796 px High-quality PNG format This is a digital product. No physical item will be shipped.After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.Colors may appear slightly different depending on your display settings.For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "4.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Quiet Escape Wallpaper Pack | Minimalist 4K/6K",
+      "meta_description": "Calm, minimalist wallpapers with layered diagonals and muted tones. 30 high-res files for desktop (4K/6K) and iPhone. Instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Desktop_Wallpaper1.jpg?v=1785549015",
+        "alt": "Desktop product image of Quiet Escape wallpaper with layered diagonal forms",
+        "width": 1920,
+        "height": 1920,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 81745,
+        "original_filename": "Desktop_Wallpaper1.jpg",
+        "local_filename": "01-Desktop_Wallpaper1.jpg",
+        "media_id": "gid://shopify/MediaImage/31792732602422",
+        "downloaded_bytes": 81745,
+        "local_path": "images/quiet-escape-wallpaper-pack/01-Desktop_Wallpaper1.jpg"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/mac_monitor_lined.jpg?v=1785549016",
+        "alt": "Desktop monitor mockup displaying a Quiet Escape minimalist diagonal wallpaper",
+        "width": 2400,
+        "height": 1341,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 369779,
+        "original_filename": "mac_monitor_lined.jpg",
+        "local_filename": "02-mac_monitor_lined.jpg",
+        "media_id": "gid://shopify/MediaImage/31792732635190",
+        "downloaded_bytes": 369779,
+        "local_path": "images/quiet-escape-wallpaper-pack/02-mac_monitor_lined.jpg"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Mobile_Wallpaper2.jpg?v=1785549015",
+        "alt": "iPhone mockup showing a Quiet Escape mobile wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 98219,
+        "original_filename": "Mobile_Wallpaper2.jpg",
+        "local_filename": "03-Mobile_Wallpaper2.jpg",
+        "media_id": "gid://shopify/MediaImage/31792732733494",
+        "downloaded_bytes": 98219,
+        "local_path": "images/quiet-escape-wallpaper-pack/03-Mobile_Wallpaper2.jpg"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Mobile_Wallpaper_053861df-1e3e-40f3-8679-b1b8523dd76c.jpg?v=1785549015",
+        "alt": "iPhone mockup showing an alternate Quiet Escape mobile colourway",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 96168,
+        "original_filename": "Mobile_Wallpaper_053861df-1e3e-40f3-8679-b1b8523dd76c.jpg",
+        "local_filename": "04-Mobile_Wallpaper_053861df-1e3e-40f3-8679-b1b8523dd76c.jpg",
+        "media_id": "gid://shopify/MediaImage/31792732700726",
+        "downloaded_bytes": 96168,
+        "local_path": "images/quiet-escape-wallpaper-pack/04-Mobile_Wallpaper_053861df-1e3e-40f3-8679-b1b8523dd76c.jpg"
+      },
+      {
+        "position": 5,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Desktop_Thumbnail.jpg?v=1785549016",
+        "alt": "Thumbnail of the Quiet Escape desktop wallpaper pack",
+        "width": 2400,
+        "height": 2400,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 294405,
+        "original_filename": "Desktop_Thumbnail.jpg",
+        "local_filename": "05-Desktop_Thumbnail.jpg",
+        "media_id": "gid://shopify/MediaImage/31792732569654",
+        "downloaded_bytes": 294405,
+        "local_path": "images/quiet-escape-wallpaper-pack/05-Desktop_Thumbnail.jpg"
+      },
+      {
+        "position": 6,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/mobile_thumbnail.jpg?v=1785549016",
+        "alt": "Thumbnail of the Quiet Escape mobile wallpaper pack",
+        "width": 2400,
+        "height": 2400,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 307303,
+        "original_filename": "mobile_thumbnail.jpg",
+        "local_filename": "06-mobile_thumbnail.jpg",
+        "media_id": "gid://shopify/MediaImage/31792732667958",
+        "downloaded_bytes": 307303,
+        "local_path": "images/quiet-escape-wallpaper-pack/06-mobile_thumbnail.jpg"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/47052842500150",
+        "title": "Default Title",
+        "sku": null,
+        "price": "4.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 1290,
+        "height": 2796,
+        "source": "description"
+      },
+      {
+        "label": "4K",
+        "source": "description"
+      },
+      {
+        "label": "6K",
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "desktop",
+      "mobile",
+      "iphone"
+    ],
+    "file_formats": [
+      "PNG"
+    ],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "wallpaper-theme",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/232125038646\"]",
+        "references": [
+          "Abstract"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "file-format-type",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/237605879862\"]",
+        "references": [
+          "PNG"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Quiet Escape Wallpaper Pack | Minimalist 4K/6K"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "Calm, minimalist wallpapers with layered diagonals and muted tones. 30 high-res files for desktop (4K/6K) and iPhone. Instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "Quiet_Escape_Pack.zip",
+      "bytes": 194978228
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9252991696950",
+    "title": "Tactile Lego Mobile Pack",
+    "handle": "tactile-lego-mobile-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "iphone",
+      "mobile",
+      "new-arrival"
+    ],
+    "created_at": "2026-08-30T00:00:17Z",
+    "published_at": "2026-08-30T00:00:18Z",
+    "updated_at": "2026-11-29T18:42:20Z",
+    "description_html": "<p><span>Give your iPhone a clean, modern look with the </span><strong><span>Tactile Lego Wallpaper Collection</span></strong><span>—a set of 15 minimalist wallpapers inspired by tactile buttons, geometric design, and softly sculpted surfaces.</span></p>\n<p><span>Each design features a balanced grid of raised pieces with carefully placed color highlights.<br><br><meta charset=\"utf-8\"></span></p>\n<h3><span>What’s Included</span></h3>\n<ul>\n<li>\n<p><span>15 high-resolution PNG wallpapers</span><span></span></p>\n</li>\n<li>\n<p><span></span><span>2010 × 4370 pixels</span></p>\n</li>\n<li>\n<p><span>Optimized for modern iPhone and Android displays</span></p>\n</li>\n<li>\n<p><span>Spacious upper area for the clock and lock-screen widgets<br></span></p>\n</li>\n<li>\n<p><span>Multiple light and dark color combinations</span></p>\n</li>\n</ul>\n<h6><span>Digital download</span></h6>\n<h6>\n<span>This is a digital product. No physical item will be shipped.<br><br></span><span>After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.</span>\n</h6>\n<h6><span>Colors may appear slightly different depending on your display settings.</span></h6>\n<h6>\n<span>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span><span></span>\n</h6>",
+    "description_plain": "Give your iPhone a clean, modern look with the Tactile Lego Wallpaper Collection—a set of 15 minimalist wallpapers inspired by tactile buttons, geometric design, and softly sculpted surfaces. Each design features a balanced grid of raised pieces with carefully placed color highlights. What’s Included 15 high-resolution PNG wallpapers 2010 × 4370 pixels Optimized for modern iPhone and Android displays Spacious upper area for the clock and lock-screen widgets Multiple light and dark color combinations Digital download This is a digital product. No physical item will be shipped.After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings. Colors may appear slightly different depending on your display settings. For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "0.00",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Tactile Lego Wallpaper Pack | iPhone & Android",
+      "meta_description": "15 minimalist iPhone and Android wallpapers inspired by tactile buttons and geometric design. High-res PNG, instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/tactile_iphone_light.png?v=1788047943",
+        "alt": "iPhone mockup showing the light colourway of the Tactile Lego button-grid wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1476409,
+        "original_filename": "tactile_iphone_light.png",
+        "local_filename": "01-tactile_iphone_light.png",
+        "media_id": "gid://shopify/MediaImage/32421762924598",
+        "downloaded_bytes": 1476409,
+        "local_path": "images/tactile-lego-mobile-pack/01-tactile_iphone_light.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/tactile_iphone_dark.png?v=1788047943",
+        "alt": "iPhone mockup showing the dark colourway of the Tactile Lego button-grid wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1415273,
+        "original_filename": "tactile_iphone_dark.png",
+        "local_filename": "02-tactile_iphone_dark.png",
+        "media_id": "gid://shopify/MediaImage/32421762957366",
+        "downloaded_bytes": 1415273,
+        "local_path": "images/tactile-lego-mobile-pack/02-tactile_iphone_dark.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/tactile_thumbnail_dark.png?v=1788047587",
+        "alt": "Dark thumbnail of the Tactile Lego mobile wallpaper pack",
+        "width": 2600,
+        "height": 2600,
+        "mime_type": "image/png",
+        "file_size_bytes": 3429406,
+        "original_filename": "tactile_thumbnail_dark.png",
+        "local_filename": "03-tactile_thumbnail_dark.png",
+        "media_id": "gid://shopify/MediaImage/32421729959990",
+        "downloaded_bytes": 3429406,
+        "local_path": "images/tactile-lego-mobile-pack/03-tactile_thumbnail_dark.png"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/tactile_thumbnail_light.png?v=1788047588",
+        "alt": "Light thumbnail of the Tactile Lego mobile wallpaper pack",
+        "width": 2600,
+        "height": 2600,
+        "mime_type": "image/png",
+        "file_size_bytes": 3455371,
+        "original_filename": "tactile_thumbnail_light.png",
+        "local_filename": "04-tactile_thumbnail_light.png",
+        "media_id": "gid://shopify/MediaImage/32421729992758",
+        "downloaded_bytes": 3455371,
+        "local_path": "images/tactile-lego-mobile-pack/04-tactile_thumbnail_light.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/47573892366390",
+        "title": "Default Title",
+        "sku": null,
+        "price": "0.00",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 2010,
+        "height": 4370,
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "iphone",
+      "android",
+      "mobile",
+      "ios"
+    ],
+    "file_formats": [
+      "PNG"
+    ],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "file-format-type",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/237605879862\"]",
+        "references": [
+          "PNG"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "operating-system",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/251392786486\",\"gid://shopify/Metaobject/251392819254\"]",
+        "references": [
+          "iOS",
+          "Android"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "software-features",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/251392753718\"]",
+        "references": [
+          "Built-in templates"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Tactile Lego Wallpaper Pack | iPhone & Android"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "15 minimalist iPhone and Android wallpapers inspired by tactile buttons and geometric design. High-res PNG, instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "tactile_lego_wallpapers.zip",
+      "bytes": 97629584
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9263545057334",
+    "title": "Honeycomb Glow Mobile Pack",
+    "handle": "honeycomb-glow-mobile-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "iphone",
+      "mobile",
+      "new-arrival"
+    ],
+    "created_at": "2026-09-01T03:10:00Z",
+    "published_at": "2026-09-01T03:10:01Z",
+    "updated_at": "2026-11-29T18:42:20Z",
+    "description_html": "<p class=\"p1\">Give your phone a bold, modern refresh with the <b>Honeycomb Glow Wallpaper Pack</b>. This collection features 10 distinctive geometric wallpapers, each combining a precise hexagonal pattern with carefully placed bursts of colour.</p>\n<p class=\"p1\">From fiery oranges and deep crimson to electric cyan, ultraviolet, emerald gold and icy blue, every design offers its own aesthetic while maintaining a cohesive dark-mode look. The spacious upper area keeps your clock and widgets easy to read.<br><br></p>\n<p class=\"p1\"><b>What’s Included</b></p>\n<ul class=\"ul1\">\n<li class=\"li2\">10 high-resolution PNG files</li>\n<li class=\"li2\">2010 × 4370 pixels</li>\n<li class=\"li2\">Optimized for modern iPhones and Android phones</li>\n<li class=\"li2\">Instant digital download<br>\n</li>\n</ul>\n<h6><span></span></h6>\n<h6><span><meta charset=\"utf-8\">This is a digital product. No physical item will be shipped.</span></h6>\n<h6>\n<span>After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.<br></span><span>Colors may appear slightly different depending on your display settings.<br></span><span>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span>\n</h6>",
+    "description_plain": "Give your phone a bold, modern refresh with the Honeycomb Glow Wallpaper Pack. This collection features 10 distinctive geometric wallpapers, each combining a precise hexagonal pattern with carefully placed bursts of colour. From fiery oranges and deep crimson to electric cyan, ultraviolet, emerald gold and icy blue, every design offers its own aesthetic while maintaining a cohesive dark-mode look. The spacious upper area keeps your clock and widgets easy to read. What’s Included 10 high-resolution PNG files 2010 × 4370 pixels Optimized for modern iPhones and Android phones Instant digital download This is a digital product. No physical item will be shipped. After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.Colors may appear slightly different depending on your display settings.For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "2.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Honeycomb Glow Wallpaper Pack | Bold Phone Wallpapers",
+      "meta_description": "10 bold geometric hexagon wallpapers in vibrant dark-mode colours for iPhone and Android. High-res PNG, instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productShot_honeycomb_ember.png?v=1788473014",
+        "alt": "iPhone mockup showing Honeycomb Glow wallpaper in an ember hexagon colourway",
+        "width": 2048,
+        "height": 2048,
+        "mime_type": "image/png",
+        "file_size_bytes": 1146566,
+        "original_filename": "productShot_honeycomb_ember.png",
+        "local_filename": "01-productShot_honeycomb_ember.png",
+        "media_id": "gid://shopify/MediaImage/32479532318774",
+        "downloaded_bytes": 1146566,
+        "local_path": "images/honeycomb-glow-mobile-pack/01-productShot_honeycomb_ember.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productShot_honeycombArctic.png?v=1788473014",
+        "alt": "iPhone mockup showing Honeycomb Glow wallpaper in an arctic hexagon colourway",
+        "width": 2048,
+        "height": 2048,
+        "mime_type": "image/png",
+        "file_size_bytes": 1158026,
+        "original_filename": "productShot_honeycombArctic.png",
+        "local_filename": "02-productShot_honeycombArctic.png",
+        "media_id": "gid://shopify/MediaImage/32479532286006",
+        "downloaded_bytes": 1158026,
+        "local_path": "images/honeycomb-glow-mobile-pack/02-productShot_honeycombArctic.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productShot_thumbnail.png?v=1788473010",
+        "alt": "Product thumbnail of the Honeycomb Glow mobile wallpaper pack",
+        "width": 2048,
+        "height": 2048,
+        "mime_type": "image/png",
+        "file_size_bytes": 2098782,
+        "original_filename": "productShot_thumbnail.png",
+        "local_filename": "03-productShot_thumbnail.png",
+        "media_id": "gid://shopify/MediaImage/32479532023862",
+        "downloaded_bytes": 2098782,
+        "local_path": "images/honeycomb-glow-mobile-pack/03-productShot_thumbnail.png"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/honeycomb-wallpaper-pack-thumbnail-dark.jpg?v=1788232154",
+        "alt": "Dark thumbnail of the Honeycomb Glow geometric wallpaper pack",
+        "width": 2000,
+        "height": 2000,
+        "mime_type": "image/jpeg",
+        "file_size_bytes": 331414,
+        "original_filename": "honeycomb-wallpaper-pack-thumbnail-dark.jpg",
+        "local_filename": "04-honeycomb-wallpaper-pack-thumbnail-dark.jpg",
+        "media_id": "gid://shopify/MediaImage/32448499056694",
+        "downloaded_bytes": 331414,
+        "local_path": "images/honeycomb-glow-mobile-pack/04-honeycomb-wallpaper-pack-thumbnail-dark.jpg"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/47591901888566",
+        "title": "Default Title",
+        "sku": null,
+        "price": "2.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 2010,
+        "height": 4370,
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "mobile",
+      "iphone",
+      "android"
+    ],
+    "file_formats": [
+      "PNG"
+    ],
+    "metafields": [
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Honeycomb Glow Wallpaper Pack | Bold Phone Wallpapers"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "10 bold geometric hexagon wallpapers in vibrant dark-mode colours for iPhone and Android. High-res PNG, instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "honeycomb-mobile-wallpapers.zip",
+      "bytes": 43256610
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9276902703158",
+    "title": "Retro Horizons Mobile Wallpaper Pack",
+    "handle": "retro-horizons-mobile-wallpaper-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "iphone",
+      "mobile",
+      "new-arrival"
+    ],
+    "created_at": "2026-09-03T16:36:27Z",
+    "published_at": "2026-09-03T16:36:29Z",
+    "updated_at": "2026-11-29T18:42:29Z",
+    "description_html": "<p><span>Bring the warm, optimistic style of the 70s and 80s to your phone with </span><strong><span>Retro Horizons - </span></strong><span>a collection of 10 high-resolution mobile wallpapers inspired by vintage interiors, sun-faded colour palettes, and bold geometric design.<br><br></span><span>Each wallpaper features smooth, layered arches in carefully selected shades of burnt orange, mustard gold, avocado green, deep blue, warm cream, crimson, and charcoal. The clean compositions leave plenty of space for your clock and icons while giving your screen a distinctive retro personality.</span></p>\n<p class=\"p1\"><b>What’s Included</b></p>\n<ul class=\"ul1\">\n<li class=\"li2\">10 high-resolution PNG files</li>\n<li class=\"li2\">2010 × 4370 pixels</li>\n<li class=\"li2\">Optimized for modern iPhones and Android phones</li>\n<li class=\"li2\">Instant digital download<br>\n</li>\n</ul>\n<h6>\n<span></span><br>\n</h6>\n<h6>\n<span>This is a digital product. No physical item will be shipped.</span><span>After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.<br></span><span>Colors may appear slightly different depending on your display settings.<br></span><span>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span>\n</h6>\n<p><span><br></span></p>",
+    "description_plain": "Bring the warm, optimistic style of the 70s and 80s to your phone with Retro Horizons - a collection of 10 high-resolution mobile wallpapers inspired by vintage interiors, sun-faded colour palettes, and bold geometric design.Each wallpaper features smooth, layered arches in carefully selected shades of burnt orange, mustard gold, avocado green, deep blue, warm cream, crimson, and charcoal. The clean compositions leave plenty of space for your clock and icons while giving your screen a distinctive retro personality. What’s Included 10 high-resolution PNG files 2010 × 4370 pixels Optimized for modern iPhones and Android phones Instant digital download This is a digital product. No physical item will be shipped.After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.Colors may appear slightly different depending on your display settings.For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "2.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Retro Horizons Wallpaper Pack | Vintage Phone Wallpapers",
+      "meta_description": "10 retro-inspired mobile wallpapers with warm 70s/80s colour palettes and bold arches. High-res PNG for iPhone and Android."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productshot-coast.png?v=1788470416",
+        "alt": "iPhone mockup showing Retro Horizons wallpaper in a warm coastal colourway with layered arches",
+        "width": 2048,
+        "height": 2048,
+        "mime_type": "image/png",
+        "file_size_bytes": 839135,
+        "original_filename": "productshot-coast.png",
+        "local_filename": "01-productshot-coast.png",
+        "media_id": "gid://shopify/MediaImage/32479337971766",
+        "downloaded_bytes": 839135,
+        "local_path": "images/retro-horizons-mobile-wallpaper-pack/01-productshot-coast.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productshot-cobalt-retro.png?v=1788470416",
+        "alt": "iPhone mockup showing Retro Horizons wallpaper in a cobalt 1970s colourway",
+        "width": 2048,
+        "height": 2048,
+        "mime_type": "image/png",
+        "file_size_bytes": 906539,
+        "original_filename": "productshot-cobalt-retro.png",
+        "local_filename": "02-productshot-cobalt-retro.png",
+        "media_id": "gid://shopify/MediaImage/32479338004534",
+        "downloaded_bytes": 906539,
+        "local_path": "images/retro-horizons-mobile-wallpaper-pack/02-productshot-cobalt-retro.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/thumbnail_retro.png?v=1788470881",
+        "alt": "Thumbnail of the Retro Horizons mobile wallpaper pack",
+        "width": 2560,
+        "height": 2560,
+        "mime_type": "image/png",
+        "file_size_bytes": 92243,
+        "original_filename": "thumbnail_retro.png",
+        "local_filename": "03-thumbnail_retro.png",
+        "media_id": "gid://shopify/MediaImage/32479371853878",
+        "downloaded_bytes": 92243,
+        "local_path": "images/retro-horizons-mobile-wallpaper-pack/03-thumbnail_retro.png"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/retro-horizon-wallpaper-pack-thumbnail.png?v=1788452866",
+        "alt": "Alternate thumbnail of the Retro Horizons vintage arch wallpaper pack",
+        "width": 2600,
+        "height": 2600,
+        "mime_type": "image/png",
+        "file_size_bytes": 465614,
+        "original_filename": "retro-horizon-wallpaper-pack-thumbnail.png",
+        "local_filename": "04-retro-horizon-wallpaper-pack-thumbnail.png",
+        "media_id": "gid://shopify/MediaImage/32478094360630",
+        "downloaded_bytes": 465614,
+        "local_path": "images/retro-horizons-mobile-wallpaper-pack/04-retro-horizon-wallpaper-pack-thumbnail.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/47614572265526",
+        "title": "Default Title",
+        "sku": null,
+        "price": "2.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 2010,
+        "height": 4370,
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "mobile",
+      "iphone",
+      "android"
+    ],
+    "file_formats": [
+      "PNG"
+    ],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "wallpaper-theme",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/232125038646\"]",
+        "references": [
+          "Abstract"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "file-format-type",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/237605879862\"]",
+        "references": [
+          "PNG"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Retro Horizons Wallpaper Pack | Vintage Phone Wallpapers"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "10 retro-inspired mobile wallpapers with warm 70s/80s colour palettes and bold arches. High-res PNG for iPhone and Android."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "retro-horizon-mobile-wallpapers-10-pack-png.zip",
+      "bytes": 600474,
+      "note": "Suspiciously small (~586 KB) for 10 high-res PNGs at 2010x4370; may be incomplete or low-quality."
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9289413689398",
+    "title": "Chromatic Fade Wallpaper Pack",
+    "handle": "chromatic-fade-mobile-wallpaper-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "desktop",
+      "mobile",
+      "new-arrival"
+    ],
+    "created_at": "2026-09-06T01:42:39Z",
+    "published_at": "2026-09-06T01:42:40Z",
+    "updated_at": "2026-11-29T18:42:29Z",
+    "description_html": "<p><span>Bring bold, modern colour to your screen with the <strong>Chromatic Fade Wallpaper Pack</strong>—a collection of 15 minimalist mobile and desktop wallpapers designed around smooth colour transitions and clean, rounded forms.</span></p>\n<p><span>From rich ember reds and deep ocean blues to calming pastels, warm neutrals, emerald greens and vibrant magentas, every design gives your phone a distinctive look while keeping icons easy to see.</span></p>\n<p><strong>What’s included:</strong></p>\n<ul>\n<li>15 wallpapers</li>\n<li>Optimized for desktop and mobile</li>\n<li>Desktop 5K resolution<meta charset=\"utf-8\">\n</li>\n</ul>\n<h6>\n<span>This is a digital product. No physical item will be shipped.</span><span>After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.<br></span><span>Colors may appear slightly different depending on your display settings.<br></span><span>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span>\n</h6>",
+    "description_plain": "Bring bold, modern colour to your screen with the Chromatic Fade Wallpaper Pack—a collection of 15 minimalist mobile and desktop wallpapers designed around smooth colour transitions and clean, rounded forms. From rich ember reds and deep ocean blues to calming pastels, warm neutrals, emerald greens and vibrant magentas, every design gives your phone a distinctive look while keeping icons easy to see. What’s included: 15 wallpapers Optimized for desktop and mobile Desktop 5K resolution This is a digital product. No physical item will be shipped.After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.Colors may appear slightly different depending on your display settings.For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "4.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Chromatic Fade Wallpaper Pack | Colourful Phone Wallpapers",
+      "meta_description": "15 minimalist mobile wallpapers with smooth colour gradients, from ember red to ocean blue. High-res PNG for iPhone and Android."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Chromatic_ProductMonitor2.png?v=1789516586",
+        "alt": "Desktop monitor mockup displaying a Chromatic Fade gradient wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 839272,
+        "original_filename": "Chromatic_ProductMonitor2.png",
+        "local_filename": "01-Chromatic_ProductMonitor2.png",
+        "media_id": "gid://shopify/MediaImage/32628812742710",
+        "downloaded_bytes": 839272,
+        "local_path": "images/chromatic-fade-mobile-wallpaper-pack/01-Chromatic_ProductMonitor2.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Chromatic_ProductMonitor1.png?v=1789516589",
+        "alt": "Desktop monitor mockup showing an alternate Chromatic Fade colourway",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 784712,
+        "original_filename": "Chromatic_ProductMonitor1.png",
+        "local_filename": "02-Chromatic_ProductMonitor1.png",
+        "media_id": "gid://shopify/MediaImage/32628813004854",
+        "downloaded_bytes": 784712,
+        "local_path": "images/chromatic-fade-mobile-wallpaper-pack/02-Chromatic_ProductMonitor1.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/ChromaticFade_ProductImage1.png?v=1788658898",
+        "alt": "iPhone mockup showing a Chromatic Fade mobile wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 935495,
+        "original_filename": "ChromaticFade_ProductImage1.png",
+        "local_filename": "03-ChromaticFade_ProductImage1.png",
+        "media_id": "gid://shopify/MediaImage/32504511889462",
+        "downloaded_bytes": 935495,
+        "local_path": "images/chromatic-fade-mobile-wallpaper-pack/03-ChromaticFade_ProductImage1.png"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/ChromaticFade_ProductImage2.png?v=1788658898",
+        "alt": "iPhone mockup showing an alternate Chromatic Fade mobile colourway",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 966182,
+        "original_filename": "ChromaticFade_ProductImage2.png",
+        "local_filename": "04-ChromaticFade_ProductImage2.png",
+        "media_id": "gid://shopify/MediaImage/32504511922230",
+        "downloaded_bytes": 966182,
+        "local_path": "images/chromatic-fade-mobile-wallpaper-pack/04-ChromaticFade_ProductImage2.png"
+      },
+      {
+        "position": 5,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Thumbnail_Desktop.png?v=1789516756",
+        "alt": "Desktop thumbnail of the Chromatic Fade wallpaper pack",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 975040,
+        "original_filename": "Thumbnail_Desktop.png",
+        "local_filename": "05-Thumbnail_Desktop.png",
+        "media_id": "gid://shopify/MediaImage/32628821721142",
+        "downloaded_bytes": 975040,
+        "local_path": "images/chromatic-fade-mobile-wallpaper-pack/05-Thumbnail_Desktop.png"
+      },
+      {
+        "position": 6,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/ChromaticFade_thumbnail.png?v=1788658898",
+        "alt": "Thumbnail of the Chromatic Fade wallpaper pack",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1046446,
+        "original_filename": "ChromaticFade_thumbnail.png",
+        "local_filename": "06-ChromaticFade_thumbnail.png",
+        "media_id": "gid://shopify/MediaImage/32504511954998",
+        "downloaded_bytes": 1046446,
+        "local_path": "images/chromatic-fade-mobile-wallpaper-pack/06-ChromaticFade_thumbnail.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/47635572981814",
+        "title": "Default Title",
+        "sku": null,
+        "price": "4.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "label": "5K",
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "mobile",
+      "desktop",
+      "android",
+      "ios",
+      "iphone"
+    ],
+    "file_formats": [
+      "PNG"
+    ],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "wallpaper-theme",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/232125038646\"]",
+        "references": [
+          "Abstract"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "file-format-type",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/237605879862\"]",
+        "references": [
+          "PNG"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "operating-system",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/251392819254\",\"gid://shopify/Metaobject/251392786486\"]",
+        "references": [
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "software-features",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/251392753718\"]",
+        "references": [
+          "Built-in templates"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Chromatic Fade Wallpaper Pack | Colourful Phone Wallpapers"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "15 minimalist mobile wallpapers with smooth colour gradients, from ember red to ocean blue. High-res PNG for iPhone and Android."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "Chromatic Fade.zip",
+      "bytes": 8854546
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9323635015734",
+    "title": "Woven Happiness Wallpaper Pack",
+    "handle": "woven-happiness-wallpaper-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "iphone",
+      "mobile",
+      "new-arrival"
+    ],
+    "created_at": "2026-09-11T23:39:59Z",
+    "published_at": "2026-09-11T23:40:00Z",
+    "updated_at": "2026-11-29T18:42:29Z",
+    "description_html": "<p><span>Bring colour, texture, and a little positivity to your screen with the </span><strong><span>Woven Happiness Wallpaper Pack - </span></strong><span>a collection of 15 mobile wallpapers featuring tactile woven textures, bold horizontal stripes, and a simple </span><strong><span>“Be Happy”</span></strong><span> message.</span></p>\n<p><span>From forest greens and warm autumn tones to ocean blues, soft pastels, vibrant purples, and classic monochrome, each design brings a cosy, distinctive feel to your everyday screen.</span></p>\n<p><strong><span>What’s included:</span></strong></p>\n<ul>\n<li><span>15 high-resolution PNG files</span></li>\n<li><span>2010x4370 pixels</span></li>\n<li><span><meta charset=\"utf-8\">Optimized for modern iPhones and Android phones</span></li>\n<li>Instant digital download</li>\n</ul>\n<h5><span><br><meta charset=\"utf-8\">This is a digital product. No physical item will be shipped.After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.<br>Colors may appear slightly different depending on your display settings.<br>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span></h5>",
+    "description_plain": "Bring colour, texture, and a little positivity to your screen with the Woven Happiness Wallpaper Pack - a collection of 15 mobile wallpapers featuring tactile woven textures, bold horizontal stripes, and a simple “Be Happy” message. From forest greens and warm autumn tones to ocean blues, soft pastels, vibrant purples, and classic monochrome, each design brings a cosy, distinctive feel to your everyday screen. What’s included: 15 high-resolution PNG files 2010x4370 pixels Optimized for modern iPhones and Android phones Instant digital download This is a digital product. No physical item will be shipped.After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.Colors may appear slightly different depending on your display settings.For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "2.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Woven Happiness Wallpaper Pack | Phone Wallpapers",
+      "meta_description": "15 mobile wallpapers with woven textures, bold stripes, and a Be Happy message. High-res PNG for iPhone and Android."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/WovenHappines_ProductShot2.png?v=1789169576",
+        "alt": "iPhone mockup showing a Woven Happiness striped textured wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1829449,
+        "original_filename": "WovenHappines_ProductShot2.png",
+        "local_filename": "01-WovenHappines_ProductShot2.png",
+        "media_id": "gid://shopify/MediaImage/32582713245750",
+        "downloaded_bytes": 1829449,
+        "local_path": "images/woven-happiness-wallpaper-pack/01-WovenHappines_ProductShot2.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/WovenHappiness_ProductShot1.png?v=1789169575",
+        "alt": "iPhone mockup showing an alternate Woven Happiness colourway",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1751401,
+        "original_filename": "WovenHappiness_ProductShot1.png",
+        "local_filename": "02-WovenHappiness_ProductShot1.png",
+        "media_id": "gid://shopify/MediaImage/32582713278518",
+        "downloaded_bytes": 1751401,
+        "local_path": "images/woven-happiness-wallpaper-pack/02-WovenHappiness_ProductShot1.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/WovenHappiness_thumbnail.png?v=1789169949",
+        "alt": "Thumbnail of the Woven Happiness mobile wallpaper pack",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 2763533,
+        "original_filename": "WovenHappiness_thumbnail.png",
+        "local_filename": "03-WovenHappiness_thumbnail.png",
+        "media_id": "gid://shopify/MediaImage/32582749126710",
+        "downloaded_bytes": 2763533,
+        "local_path": "images/woven-happiness-wallpaper-pack/03-WovenHappiness_thumbnail.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/47709921607734",
+        "title": "Default Title",
+        "sku": null,
+        "price": "2.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 2010,
+        "height": 4370,
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "mobile",
+      "iphone",
+      "android",
+      "ios"
+    ],
+    "file_formats": [
+      "PNG"
+    ],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "file-format-type",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/237605879862\"]",
+        "references": [
+          "PNG"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "operating-system",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/251392819254\",\"gid://shopify/Metaobject/251392786486\"]",
+        "references": [
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Woven Happiness Wallpaper Pack | Phone Wallpapers"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "15 mobile wallpapers with woven textures, bold stripes, and a Be Happy message. High-res PNG for iPhone and Android."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "Woven Happiness Wallpaper Pack.zip",
+      "bytes": 41636283
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9364786905142",
+    "title": "iPhone 18 Celebration Dark Mode",
+    "handle": "iphone-18-celebration-dark-mode",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "iphone",
+      "mobile"
+    ],
+    "created_at": "2026-09-18T22:49:54Z",
+    "published_at": "2026-09-18T22:49:55Z",
+    "updated_at": "2026-11-29T19:36:53Z",
+    "description_html": "<p><span>18 new wallpapers. A darker look for a new generation.</span></p>\n<p><span>Celebrate the release of iPhone 18 with a collection of minimalist wallpapers in deep black, charcoal, graphite, and silver. From flowing metallic curves and luminous edges to soft satin dunes and sculpted textures, each design brings depth and detail to your screen.</span><strong><span><meta charset=\"utf-8\"></span></strong></p>\n<p><strong><span>What’s included:</span></strong></p>\n<ul>\n<li><span>18 high-resolution PNG files</span></li>\n<li><span>1200 x 2600 pixels</span></li>\n<li><span>Optimized for modern iPhones and Android phones</span></li>\n<li>Instant digital download</li>\n</ul>\n<p><strong><span><br></span></strong></p>",
+    "description_plain": "18 new wallpapers. A darker look for a new generation. Celebrate the release of iPhone 18 with a collection of minimalist wallpapers in deep black, charcoal, graphite, and silver. From flowing metallic curves and luminous edges to soft satin dunes and sculpted textures, each design brings depth and detail to your screen. What’s included: 18 high-resolution PNG files 1200 x 2600 pixels Optimized for modern iPhones and Android phones Instant digital download",
+    "price": {
+      "amount": "2.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "iPhone 18 Celebration Dark Mode Wallpaper Pack",
+      "meta_description": "18 minimalist dark-mode wallpapers in black, charcoal, graphite, and silver. High-res PNG for iPhone and Android. Instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/ProductShot_Darkmode2.png?v=1789771779",
+        "alt": "iPhone mockup showing an iPhone 18 Celebration dark-mode wallpaper with stacked metallic curves",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1248313,
+        "original_filename": "ProductShot_Darkmode2.png",
+        "local_filename": "01-ProductShot_Darkmode2.png",
+        "media_id": "gid://shopify/MediaImage/32675125985334",
+        "downloaded_bytes": 1248313,
+        "local_path": "images/iphone-18-celebration-dark-mode/01-ProductShot_Darkmode2.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productShot_darkmode.png?v=1789771779",
+        "alt": "iPhone mockup showing an alternate iPhone 18 Celebration dark-mode wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1669974,
+        "original_filename": "productShot_darkmode.png",
+        "local_filename": "02-productShot_darkmode.png",
+        "media_id": "gid://shopify/MediaImage/32675126018102",
+        "downloaded_bytes": 1669974,
+        "local_path": "images/iphone-18-celebration-dark-mode/02-productShot_darkmode.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/thumbnail_darkMode.png?v=1789771774",
+        "alt": "Thumbnail of the iPhone 18 Celebration Dark Mode wallpaper pack",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1369730,
+        "original_filename": "thumbnail_darkMode.png",
+        "local_filename": "03-thumbnail_darkMode.png",
+        "media_id": "gid://shopify/MediaImage/32675125919798",
+        "downloaded_bytes": 1369730,
+        "local_path": "images/iphone-18-celebration-dark-mode/03-thumbnail_darkMode.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/47784687271990",
+        "title": "Default Title",
+        "sku": null,
+        "price": "2.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 1200,
+        "height": 2600,
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "iphone",
+      "android",
+      "mobile"
+    ],
+    "file_formats": [
+      "PNG"
+    ],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "file-format-type",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/237605879862\"]",
+        "references": [
+          "PNG"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "iPhone 18 Celebration Dark Mode Wallpaper Pack"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "18 minimalist dark-mode wallpapers in black, charcoal, graphite, and silver. High-res PNG for iPhone and Android. Instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "Dark Mode iPhone release.zip",
+      "bytes": 46980143
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9391125463094",
+    "title": "Grain Theory Mobile Wallpaper Pack",
+    "handle": "grain-theory-mobile-wallpaper-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "iphone",
+      "mobile"
+    ],
+    "created_at": "2026-09-22T23:05:08Z",
+    "published_at": "2026-09-22T23:05:10Z",
+    "updated_at": "2026-11-29T18:42:29Z",
+    "description_html": "<p>A collection of gritty, textured wallpapers built around bold geometry, muted colour palettes, and raw industrial detail.</p>\n<p>Designed to give your iPhone a clean, modern look with just enough grain, depth, and character to stand out without feeling busy.<br><br><meta charset=\"utf-8\"></p>\n<p class=\"p1\"><b>What’s Included</b></p>\n<ul class=\"ul1\">\n<li class=\"li2\">15 high-resolution PNG files</li>\n<li class=\"li2\">2010 × 4370 pixels</li>\n<li class=\"li2\">Optimized for modern iPhones and Android phones</li>\n<li class=\"li2\">Instant digital download</li>\n</ul>",
+    "description_plain": "A collection of gritty, textured wallpapers built around bold geometry, muted colour palettes, and raw industrial detail. Designed to give your iPhone a clean, modern look with just enough grain, depth, and character to stand out without feeling busy. What’s Included 15 high-resolution PNG files 2010 × 4370 pixels Optimized for modern iPhones and Android phones Instant digital download",
+    "price": {
+      "amount": "2.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Grain Theory Mobile Wallpaper Pack | Textured iPhone Wallpapers",
+      "meta_description": "15 gritty, textured geometric wallpapers in muted palettes for iPhone and Android. High-res PNG, instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319326322742",
+        "title": "Home page",
+        "handle": "frontpage"
+      },
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/shopify_image1.png?v=1790120397",
+        "alt": "iPhone mockup showing Grain Theory wallpaper with blue, beige, and charcoal textured geometric shapes",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1757154,
+        "original_filename": "shopify_image1.png",
+        "local_filename": "01-shopify_image1.png",
+        "media_id": "gid://shopify/MediaImage/32751905701942",
+        "downloaded_bytes": 1757154,
+        "local_path": "images/grain-theory-mobile-wallpaper-pack/01-shopify_image1.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/shopify_image2.png?v=1790120494",
+        "alt": "iPhone mockup showing Grain Theory wallpaper with rust, green, and grey textured geometric shapes",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1768291,
+        "original_filename": "shopify_image2.png",
+        "local_filename": "02-shopify_image2.png",
+        "media_id": "gid://shopify/MediaImage/32751910125622",
+        "downloaded_bytes": 1768291,
+        "local_path": "images/grain-theory-mobile-wallpaper-pack/02-shopify_image2.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/grain_theory_thumbnail_light.png?v=1790118127",
+        "alt": "Light thumbnail of the Grain Theory mobile wallpaper pack",
+        "width": 1600,
+        "height": 1600,
+        "mime_type": "image/png",
+        "file_size_bytes": 1738956,
+        "original_filename": "grain_theory_thumbnail_light.png",
+        "local_filename": "03-grain_theory_thumbnail_light.png",
+        "media_id": "gid://shopify/MediaImage/32751762079798",
+        "downloaded_bytes": 1738956,
+        "local_path": "images/grain-theory-mobile-wallpaper-pack/03-grain_theory_thumbnail_light.png"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/grain_theory_thumbnail_dark.png?v=1790118174",
+        "alt": "Dark thumbnail of the Grain Theory mobile wallpaper pack",
+        "width": 1600,
+        "height": 1600,
+        "mime_type": "image/png",
+        "file_size_bytes": 1734221,
+        "original_filename": "grain_theory_thumbnail_dark.png",
+        "local_filename": "04-grain_theory_thumbnail_dark.png",
+        "media_id": "gid://shopify/MediaImage/32751765061686",
+        "downloaded_bytes": 1734221,
+        "local_path": "images/grain-theory-mobile-wallpaper-pack/04-grain_theory_thumbnail_dark.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/47843842293814",
+        "title": "Default Title",
+        "sku": null,
+        "price": "2.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 2010,
+        "height": 4370,
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "iphone",
+      "android",
+      "mobile",
+      "ios"
+    ],
+    "file_formats": [
+      "PNG"
+    ],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "wallpaper-theme",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/232125038646\"]",
+        "references": [
+          "Abstract"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "file-format-type",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/237605879862\"]",
+        "references": [
+          "PNG"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "operating-system",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/251392819254\",\"gid://shopify/Metaobject/251392786486\"]",
+        "references": [
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "software-features",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/278224437302\"]",
+        "references": [
+          "Offline access"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Grain Theory Mobile Wallpaper Pack | Textured iPhone Wallpapers"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "15 gritty, textured geometric wallpapers in muted palettes for iPhone and Android. High-res PNG, instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "Grain_Theory_Wallpaper.zip",
+      "bytes": 28726860
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9402037141558",
+    "title": "Flux Capacitor Wallpaper Pack",
+    "handle": "flux-capacitor-wallpaper-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "desktop",
+      "iphone",
+      "new-arrival"
+    ],
+    "created_at": "2026-09-24T22:59:36Z",
+    "published_at": "2026-09-24T22:59:37Z",
+    "updated_at": "2026-11-29T18:42:35Z",
+    "description_html": "<p><span>Give your screen a little time-travel energy. </span><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\">Electric-blue light crackles inside a retro Flux Capacitor, set against a deep navy-black background. Moody, cinematic, and unmistakably sci-fi—it’s a bold upgrade for your everyday devices.</span></p>\n<p><span>This digital wallpaper pack includes versions for desktop, mobile, tablet, and smartwatch, so you can carry the same futuristic look across your screens.</span></p>\n<p><strong><span>No plutonium required.<br></span></strong></p>\n<p><br><em><strong>What are the wallpaper sizes/resolution?</strong></em><br><em>All our wallpapers are high-resolution (4K+) to ensure crystal-clear quality on any screen. Typical dimensions are:</em></p>\n<ul class=\"product-faq__sizes\">\n<li><em>Desktop (16:9): 3840 × 2160<meta charset=\"utf-8\"></em></li>\n<li><em>Phone (9:16): 2160 × 3840</em></li>\n<li><em>Tablet (4:3): 2880 × 2160</em></li>\n<li style=\"font-style: italic;\"><em>Smartwatch: 2048 × 2048</em></li>\n</ul>\n<p class=\"product-faq__question\"><em><strong>How will I receive my wallpaper?<br></strong>You will receive an email with a download link after purchase.</em></p>\n<p class=\"product-faq__question\"><em><strong>Can I get a refund?<br></strong>Digital products are non-refundable once ordered.</em></p>\n<h5><span>Colors/dimensions may appear slightly different depending on your display settings.<br>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span></h5>\n<p><strong><span></span></strong><br></p>",
+    "description_plain": "Give your screen a little time-travel energy. Electric-blue light crackles inside a retro Flux Capacitor, set against a deep navy-black background. Moody, cinematic, and unmistakably sci-fi—it’s a bold upgrade for your everyday devices. This digital wallpaper pack includes versions for desktop, mobile, tablet, and smartwatch, so you can carry the same futuristic look across your screens. No plutonium required. What are the wallpaper sizes/resolution?All our wallpapers are high-resolution (4K+) to ensure crystal-clear quality on any screen. Typical dimensions are: Desktop (16:9): 3840 × 2160 Phone (9:16): 2160 × 3840 Tablet (4:3): 2880 × 2160 Smartwatch: 2048 × 2048 How will I receive my wallpaper?You will receive an email with a download link after purchase. Can I get a refund?Digital products are non-refundable once ordered. Colors/dimensions may appear slightly different depending on your display settings.For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "2.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Flux Capacitor Wallpaper Pack | Sci-Fi 4K Wallpapers",
+      "meta_description": "Cinematic sci-fi wallpapers of a glowing Flux Capacitor on a navy-black background. Versions for desktop, mobile, tablet, and smartwatch. Instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319326322742",
+        "title": "Home page",
+        "handle": "frontpage"
+      },
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productImage_All.png?v=1790290176",
+        "alt": "Product image of the Flux Capacitor wallpaper pack across desktop, phone, tablet, and watch",
+        "width": 1087,
+        "height": 1447,
+        "mime_type": "image/png",
+        "file_size_bytes": 1618295,
+        "original_filename": "productImage_All.png",
+        "local_filename": "01-productImage_All.png",
+        "media_id": "gid://shopify/MediaImage/32777153052726",
+        "downloaded_bytes": 1618295,
+        "local_path": "images/flux-capacitor-wallpaper-pack/01-productImage_All.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productImage_phone_35e4d635-17d1-410d-a68e-5f8ad0b35f53.png?v=1790290717",
+        "alt": "iPhone mockup showing the Flux Capacitor sci-fi wallpaper",
+        "width": 1087,
+        "height": 1446,
+        "mime_type": "image/png",
+        "file_size_bytes": 1654927,
+        "original_filename": "productImage_phone_35e4d635-17d1-410d-a68e-5f8ad0b35f53.png",
+        "local_filename": "02-productImage_phone_35e4d635-17d1-410d-a68e-5f8ad0b35f53.png",
+        "media_id": "gid://shopify/MediaImage/32777198993462",
+        "downloaded_bytes": 1654927,
+        "local_path": "images/flux-capacitor-wallpaper-pack/02-productImage_phone_35e4d635-17d1-410d-a68e-5f8ad0b35f53.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productImage_monitor.png?v=1790290016",
+        "alt": "Desktop monitor mockup displaying the Flux Capacitor wallpaper",
+        "width": 1086,
+        "height": 1448,
+        "mime_type": "image/png",
+        "file_size_bytes": 1232633,
+        "original_filename": "productImage_monitor.png",
+        "local_filename": "03-productImage_monitor.png",
+        "media_id": "gid://shopify/MediaImage/32777148760118",
+        "downloaded_bytes": 1232633,
+        "local_path": "images/flux-capacitor-wallpaper-pack/03-productImage_monitor.png"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productImage_tablet.png?v=1790290013",
+        "alt": "Tablet mockup displaying the Flux Capacitor wallpaper",
+        "width": 1086,
+        "height": 1448,
+        "mime_type": "image/png",
+        "file_size_bytes": 1228089,
+        "original_filename": "productImage_tablet.png",
+        "local_filename": "04-productImage_tablet.png",
+        "media_id": "gid://shopify/MediaImage/32777148661814",
+        "downloaded_bytes": 1228089,
+        "local_path": "images/flux-capacitor-wallpaper-pack/04-productImage_tablet.png"
+      },
+      {
+        "position": 5,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/productImage_watch.png?v=1790290019",
+        "alt": "Smartwatch mockup displaying the Flux Capacitor wallpaper",
+        "width": 1086,
+        "height": 1448,
+        "mime_type": "image/png",
+        "file_size_bytes": 1257585,
+        "original_filename": "productImage_watch.png",
+        "local_filename": "05-productImage_watch.png",
+        "media_id": "gid://shopify/MediaImage/32777148825654",
+        "downloaded_bytes": 1257585,
+        "local_path": "images/flux-capacitor-wallpaper-pack/05-productImage_watch.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/47865180487734",
+        "title": "Default Title",
+        "sku": null,
+        "price": "2.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 3840,
+        "height": 2160,
+        "source": "description"
+      },
+      {
+        "width": 2160,
+        "height": 3840,
+        "source": "description"
+      },
+      {
+        "width": 2880,
+        "height": 2160,
+        "source": "description"
+      },
+      {
+        "width": 2048,
+        "height": 2048,
+        "source": "description"
+      },
+      {
+        "label": "4K",
+        "source": "description"
+      },
+      {
+        "label": "16:9",
+        "source": "description"
+      },
+      {
+        "label": "9:16",
+        "source": "description"
+      },
+      {
+        "label": "4:3",
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "desktop",
+      "mobile",
+      "tablet",
+      "smartwatch",
+      "iphone"
+    ],
+    "file_formats": [],
+    "metafields": [
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Flux Capacitor Wallpaper Pack | Sci-Fi 4K Wallpapers"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "Cinematic sci-fi wallpapers of a glowing Flux Capacitor on a navy-black background. Versions for desktop, mobile, tablet, and smartwatch. Instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "Flux_Capacitor_Wallpaper_Pack.zip",
+      "bytes": 7329270
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9576555446326",
+    "title": "Midnight Fuel Wallpaper Pack",
+    "handle": "midnight-fuel-wallpaper-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "desktop",
+      "new-arrival"
+    ],
+    "created_at": "2026-10-24T23:08:57Z",
+    "published_at": "2026-11-07T22:24:28Z",
+    "updated_at": "2026-11-29T19:37:28Z",
+    "description_html": "<p data-pm-slice=\"1 1 []\"><span>Quiet roads. Heavy fog. Neon glowing through the dark.</span></p>\n<p><span>Midnight Fuel is a cinematic wallpaper collection inspired by empty gas stations, late-night drives, and those strange places that feel completely different after midnight.</span></p>\n<p><span>Each wallpaper combines moody atmosphere, soft fog, deep shadows, and glowing colour to create a nostalgic, slightly eerie look that feels pulled from a forgotten movie scene.</span></p>\n<p><span>Perfect for anyone who likes atmospheric photography, cinematic night scenes, retro roadside aesthetics, and wallpapers with a little mystery.</span></p>\n<p><strong><span>Includes:</span></strong><br><span>• 4K desktop and mobile wallpapers</span><br><span>• 16:9 aspect ratio for desktop &amp; 9:16 mobile</span><br><span>• High-quality JPEG files</span></p>\n<h6>\n<meta charset=\"utf-8\"> <span>This is a digital product. No physical item will be shipped.</span><span>After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.<br></span><span>Colors may appear slightly different depending on your display settings.<br></span><span>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span>\n</h6>",
+    "description_plain": "Quiet roads. Heavy fog. Neon glowing through the dark. Midnight Fuel is a cinematic wallpaper collection inspired by empty gas stations, late-night drives, and those strange places that feel completely different after midnight. Each wallpaper combines moody atmosphere, soft fog, deep shadows, and glowing colour to create a nostalgic, slightly eerie look that feels pulled from a forgotten movie scene. Perfect for anyone who likes atmospheric photography, cinematic night scenes, retro roadside aesthetics, and wallpapers with a little mystery. Includes:• 4K desktop and mobile wallpapers• 16:9 aspect ratio for desktop & 9:16 mobile• High-quality JPEG files This is a digital product. No physical item will be shipped.After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.Colors may appear slightly different depending on your display settings.For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "4.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Midnight Fuel Wallpaper Pack | Cinematic 4K Desktop Wallpapers",
+      "meta_description": "Moody, cinematic desktop and mobile wallpapers inspired by late-night gas stations, fog, and neon. High-res files for 4K displays. Instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319326322742",
+        "title": "Home page",
+        "handle": "frontpage"
+      },
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/monitor-blue-product.png?v=1794089810",
+        "alt": "Desktop monitor mockup showing Midnight Fuel wallpaper in a blue neon night colourway",
+        "width": 1672,
+        "height": 941,
+        "mime_type": "image/png",
+        "file_size_bytes": 1406819,
+        "original_filename": "monitor-blue-product.png",
+        "local_filename": "01-monitor-blue-product.png",
+        "media_id": "gid://shopify/MediaImage/33421679820854",
+        "downloaded_bytes": 1406819,
+        "local_path": "images/midnight-fuel-wallpaper-pack/01-monitor-blue-product.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/monitor-purple-product.png?v=1794089810",
+        "alt": "Desktop monitor mockup showing Midnight Fuel wallpaper in a purple neon night colourway",
+        "width": 1672,
+        "height": 941,
+        "mime_type": "image/png",
+        "file_size_bytes": 1423863,
+        "original_filename": "monitor-purple-product.png",
+        "local_filename": "02-monitor-purple-product.png",
+        "media_id": "gid://shopify/MediaImage/33421679853622",
+        "downloaded_bytes": 1423863,
+        "local_path": "images/midnight-fuel-wallpaper-pack/02-monitor-purple-product.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/fuel-desktop-thumbnail.png?v=1794090226",
+        "alt": "Desktop thumbnail of the Midnight Fuel cinematic wallpaper pack",
+        "width": 2048,
+        "height": 1600,
+        "mime_type": "image/png",
+        "file_size_bytes": 1991389,
+        "original_filename": "fuel-desktop-thumbnail.png",
+        "local_filename": "03-fuel-desktop-thumbnail.png",
+        "media_id": "gid://shopify/MediaImage/33421695680566",
+        "downloaded_bytes": 1991389,
+        "local_path": "images/midnight-fuel-wallpaper-pack/03-fuel-desktop-thumbnail.png"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/mobie-sun.png?v=1794090248",
+        "alt": "iPhone mockup showing a Midnight Fuel wallpaper of a neon-lit gas station at night on wet pavement",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1531433,
+        "original_filename": "mobie-sun.png",
+        "local_filename": "04-mobie-sun.png",
+        "media_id": "gid://shopify/MediaImage/33421696368694",
+        "downloaded_bytes": 1531433,
+        "local_path": "images/midnight-fuel-wallpaper-pack/04-mobie-sun.png"
+      },
+      {
+        "position": 5,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/mobile-blue.png?v=1794090248",
+        "alt": "iPhone mockup showing a Midnight Fuel mobile wallpaper in a blue night colourway",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1366134,
+        "original_filename": "mobile-blue.png",
+        "local_filename": "05-mobile-blue.png",
+        "media_id": "gid://shopify/MediaImage/33421696401462",
+        "downloaded_bytes": 1366134,
+        "local_path": "images/midnight-fuel-wallpaper-pack/05-mobile-blue.png"
+      },
+      {
+        "position": 6,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Fuel-mobile-thumbnail.png?v=1794089810",
+        "alt": "Mobile thumbnail of the Midnight Fuel wallpaper pack",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1875698,
+        "original_filename": "Fuel-mobile-thumbnail.png",
+        "local_filename": "06-Fuel-mobile-thumbnail.png",
+        "media_id": "gid://shopify/MediaImage/33421679788086",
+        "downloaded_bytes": 1875698,
+        "local_path": "images/midnight-fuel-wallpaper-pack/06-Fuel-mobile-thumbnail.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/48296288190518",
+        "title": "Default Title",
+        "sku": null,
+        "price": "4.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "label": "4K",
+        "source": "description"
+      },
+      {
+        "label": "16:9",
+        "source": "description"
+      },
+      {
+        "label": "9:16",
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "desktop",
+      "mobile"
+    ],
+    "file_formats": [
+      "JPEG"
+    ],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "file-format-type",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/466407784502\"]",
+        "references": [
+          "JPEG"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "wallpaper-theme",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/466407882806\"]",
+        "references": [
+          "Movies & TV"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Midnight Fuel Wallpaper Pack | Cinematic 4K Desktop Wallpapers"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "Moody, cinematic desktop and mobile wallpapers inspired by late-night gas stations, fog, and neon. High-res files for 4K displays. Instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "Midnight-Fuel-Wallpaper.zip",
+      "bytes": 249860619
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9744890921014",
+    "title": "Metallic Space Mobile Pack",
+    "handle": "metallic-space-mobile-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "iphone",
+      "mobile",
+      "new-arrival"
+    ],
+    "created_at": "2026-11-17T01:33:20Z",
+    "published_at": "2026-11-17T01:33:22Z",
+    "updated_at": "2026-11-29T18:42:35Z",
+    "description_html": "<p><meta charset=\"utf-8\"></p>\n<p data-pm-slice=\"1 1 []\"><strong><span>A little glow. A lot of atmosphere.</span></strong></p>\n<p><span>Meet </span><strong><span>Metallic Space</span></strong><span>, a collection of 10 minimalist wallpapers designed to bring depth, colour, and a futuristic aesthetic to your screen.</span></p>\n<p><span>Inspired by metallic surfaces and ambient lighting, each design features six softly illuminated, rounded layers stacked against a deep black background. Smooth gradients, subtle reflections, and vibrant colour combinations create a sleek, almost three-dimensional appearance.</span></p>\n<p><span>From cool electric blues and cosmic purples to warm amber, copper, and crimson, Metallic Space adds just the right amount of colour without overwhelming your screen.</span></p>\n<p><span><meta charset=\"utf-8\">\n<b>What’s Included</b></span></p>\n<p><span><meta charset=\"utf-8\"></span></p>\n<ul class=\"ul1\">\n<li class=\"li2\">10 high-resolution PNG files</li>\n<li class=\"li2\">2010 × 4370 pixels</li>\n<li class=\"li2\">Optimized for modern iPhones and Android phones</li>\n<li class=\"li2\">Instant digital download</li>\n</ul>\n<p><meta charset=\"utf-8\"></p>\n<h6><span>This is a digital product. No physical item will be shipped.</span></h6>\n<h6>\n<span>After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.<br></span><span>Colors may appear slightly different depending on your display settings.<br></span><span>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span>\n</h6>",
+    "description_plain": "A little glow. A lot of atmosphere. Meet Metallic Space, a collection of 10 minimalist wallpapers designed to bring depth, colour, and a futuristic aesthetic to your screen. Inspired by metallic surfaces and ambient lighting, each design features six softly illuminated, rounded layers stacked against a deep black background. Smooth gradients, subtle reflections, and vibrant colour combinations create a sleek, almost three-dimensional appearance. From cool electric blues and cosmic purples to warm amber, copper, and crimson, Metallic Space adds just the right amount of colour without overwhelming your screen. What’s Included 10 high-resolution PNG files 2010 × 4370 pixels Optimized for modern iPhones and Android phones Instant digital download This is a digital product. No physical item will be shipped. After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.Colors may appear slightly different depending on your display settings.For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "2.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Metallic Space Mobile Pack | Minimalist Phone Wallpapers",
+      "meta_description": "10 minimalist mobile wallpapers with metallic layers, soft glow, and deep black backgrounds. High-res PNG for iPhone and Android. Instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319326322742",
+        "title": "Home page",
+        "handle": "frontpage"
+      },
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/product-shot-ember.png?v=1794879150",
+        "alt": "iPhone mockup showing Metallic Space wallpaper with six glowing ember-to-gold rounded layers on black",
+        "width": 2048,
+        "height": 2048,
+        "mime_type": "image/png",
+        "file_size_bytes": 923015,
+        "original_filename": "product-shot-ember.png",
+        "local_filename": "01-product-shot-ember.png",
+        "media_id": "gid://shopify/MediaImage/33631931170870",
+        "downloaded_bytes": 923015,
+        "local_path": "images/metallic-space-mobile-pack/01-product-shot-ember.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/product-shot-ocean-to-violet.png?v=1794879150",
+        "alt": "iPhone mockup showing Metallic Space wallpaper in an ocean-to-violet colourway",
+        "width": 2048,
+        "height": 2048,
+        "mime_type": "image/png",
+        "file_size_bytes": 923215,
+        "original_filename": "product-shot-ocean-to-violet.png",
+        "local_filename": "02-product-shot-ocean-to-violet.png",
+        "media_id": "gid://shopify/MediaImage/33631931203638",
+        "downloaded_bytes": 923215,
+        "local_path": "images/metallic-space-mobile-pack/02-product-shot-ocean-to-violet.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/pill-wallpapers-thumbnail.png?v=1794879150",
+        "alt": "Thumbnail of the Metallic Space mobile wallpaper pack",
+        "width": 1932,
+        "height": 1932,
+        "mime_type": "image/png",
+        "file_size_bytes": 532187,
+        "original_filename": "pill-wallpapers-thumbnail.png",
+        "local_filename": "03-pill-wallpapers-thumbnail.png",
+        "media_id": "gid://shopify/MediaImage/33631931138102",
+        "downloaded_bytes": 532187,
+        "local_path": "images/metallic-space-mobile-pack/03-pill-wallpapers-thumbnail.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/48808664891446",
+        "title": "Default Title",
+        "sku": null,
+        "price": "2.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 2010,
+        "height": 4370,
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "iphone",
+      "android",
+      "mobile"
+    ],
+    "file_formats": [
+      "PNG"
+    ],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "file-format-type",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/237605879862\"]",
+        "references": [
+          "PNG"
+        ]
+      },
+      {
+        "namespace": "shopify",
+        "key": "wallpaper-theme",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/232125038646\"]",
+        "references": [
+          "Abstract"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Metallic Space Mobile Pack | Minimalist Phone Wallpapers"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "10 minimalist mobile wallpapers with metallic layers, soft glow, and deep black backgrounds. High-res PNG for iPhone and Android. Instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "Metallic-Space_Mobile_Wallpaper.zip",
+      "bytes": 79734067
+    }
+  },
+  {
+    "id": "gid://shopify/Product/9857285292086",
+    "title": "Terrain No. 01 Wallpaper Pack",
+    "handle": "terrain-no-01-wallpaper-pack",
+    "status": "ACTIVE",
+    "product_type": "Digital Wallpaper",
+    "vendor": "Elevate Digital Supply",
+    "tags": [
+      "desktop",
+      "mobile",
+      "new-arrival"
+    ],
+    "created_at": "2026-11-28T22:32:53Z",
+    "published_at": "2026-11-28T22:32:54Z",
+    "updated_at": "2026-11-29T18:42:35Z",
+    "description_html": "<p><meta charset=\"utf-8\"></p>\n<p><span>Inspired by the natural formations of the Earth, Terrain No. 01 brings the precision of topographic mapping together with the beauty of minimalist digital art.</span></p>\n<p><strong><span>Three distinctive colourways</span></strong></p>\n<ul>\n<li>\n<p><strong><span>Petrol Teal:</span></strong><span> Deep blue-green tones with muted gold contours and atmospheric shadows.</span></p>\n</li>\n<li>\n<p><strong><span>Warm Beige:</span></strong><span> Soft ivory, sandstone and warm neutral tones for a calm, refined workspace.</span></p>\n</li>\n<li>\n<p><strong><span>Charcoal Black:</span></strong><span> Rich blacks and smoky silver contours for a sophisticated dark-mode aesthetic.</span></p>\n</li>\n</ul>\n<p><strong><span>What's included</span></strong></p>\n<p><span>3 high-resolution desktop and mobile wallpapers across three colourways, individually composed for five display resolutions:</span></p>\n<ul>\n<li>\n<p><span>3840 × 2160 — 4K</span></p>\n</li>\n<li>\n<p><span>5120 × 2880 — 5K</span></p>\n</li>\n<li>\n<p><span>5120 × 2160 — Ultrawide</span></p>\n</li>\n<li>\n<p><span>3456 × 2234 — MacBook Pro 16\"</span></p>\n</li>\n<li>\n<p><span>2560 × 1600 — 16:10 displays</span></p>\n</li>\n<li><span>9:16 <meta charset=\"utf-8\">— Mobile</span></li>\n</ul>\n<p> </p>\n<p><span>This is a digital product. No physical item will be shipped.</span><span>After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.<br></span><span>Colors may appear slightly different depending on your display settings.<br></span><span>For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.</span></p>",
+    "description_plain": "Inspired by the natural formations of the Earth, Terrain No. 01 brings the precision of topographic mapping together with the beauty of minimalist digital art. Three distinctive colourways Petrol Teal: Deep blue-green tones with muted gold contours and atmospheric shadows. Warm Beige: Soft ivory, sandstone and warm neutral tones for a calm, refined workspace. Charcoal Black: Rich blacks and smoky silver contours for a sophisticated dark-mode aesthetic. What's included 3 high-resolution desktop and mobile wallpapers across three colourways, individually composed for five display resolutions: 3840 × 2160 — 4K 5120 × 2880 — 5K 5120 × 2160 — Ultrawide 3456 × 2234 — MacBook Pro 16\" 2560 × 1600 — 16:10 displays 9:16 — Mobile This is a digital product. No physical item will be shipped.After completing your purchase, you’ll receive a download link containing all wallpaper files. Choose the folder for your device, save your preferred wallpaper, and apply it through your device settings.Colors may appear slightly different depending on your display settings.For personal use only. Redistribution, resale, sharing, or commercial use of the included files is not permitted.",
+    "price": {
+      "amount": "2.99",
+      "currency": "CAD"
+    },
+    "compare_at": null,
+    "seo": {
+      "title": "Terrain No. 01 Wallpaper Pack | Topographic 4K/6K Wallpapers",
+      "meta_description": "Topographic, map-inspired wallpapers in petrol teal, warm beige, and charcoal black. Desktop and mobile files in high resolution. Instant digital download."
+    },
+    "collections": [
+      {
+        "id": "gid://shopify/Collection/319326322742",
+        "title": "Home page",
+        "handle": "frontpage"
+      },
+      {
+        "id": "gid://shopify/Collection/319634767926",
+        "title": "Wallpapers",
+        "handle": "wallpapers"
+      },
+      {
+        "id": "gid://shopify/Collection/324205609014",
+        "title": "New Items",
+        "handle": "new-items"
+      }
+    ],
+    "images": [
+      {
+        "position": 1,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/LayeredTopographicWallpaperCollection.png?v=1795905054",
+        "alt": "Collection image of Terrain No. 01 topographic wallpapers in teal, beige, and charcoal",
+        "width": 1024,
+        "height": 1536,
+        "mime_type": "image/png",
+        "file_size_bytes": 1691974,
+        "original_filename": "LayeredTopographicWallpaperCollection.png",
+        "local_filename": "01-LayeredTopographicWallpaperCollection.png",
+        "media_id": "gid://shopify/MediaImage/33962969792566",
+        "downloaded_bytes": 1691974,
+        "local_path": "images/terrain-no-01-wallpaper-pack/01-LayeredTopographicWallpaperCollection.png"
+      },
+      {
+        "position": 2,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/MinimalistMonitorwithTealTopographicWallpaper.png?v=1795905054",
+        "alt": "Desktop monitor mockup showing Terrain No. 01 petrol teal topographic wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1395835,
+        "original_filename": "MinimalistMonitorwithTealTopographicWallpaper.png",
+        "local_filename": "02-MinimalistMonitorwithTealTopographicWallpaper.png",
+        "media_id": "gid://shopify/MediaImage/33962969956406",
+        "downloaded_bytes": 1395835,
+        "local_path": "images/terrain-no-01-wallpaper-pack/02-MinimalistMonitorwithTealTopographicWallpaper.png"
+      },
+      {
+        "position": 3,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/SilverMonitorwithTopographicDisplay.png?v=1795905054",
+        "alt": "Desktop monitor mockup showing Terrain No. 01 charcoal topographic wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1388484,
+        "original_filename": "SilverMonitorwithTopographicDisplay.png",
+        "local_filename": "03-SilverMonitorwithTopographicDisplay.png",
+        "media_id": "gid://shopify/MediaImage/33962969923638",
+        "downloaded_bytes": 1388484,
+        "local_path": "images/terrain-no-01-wallpaper-pack/03-SilverMonitorwithTopographicDisplay.png"
+      },
+      {
+        "position": 4,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Beige_Topography_Product_Image.png?v=1795905054",
+        "alt": "Desktop product image of Terrain No. 01 warm beige topographic wallpaper",
+        "width": 1254,
+        "height": 1254,
+        "mime_type": "image/png",
+        "file_size_bytes": 1361753,
+        "original_filename": "Beige_Topography_Product_Image.png",
+        "local_filename": "04-Beige_Topography_Product_Image.png",
+        "media_id": "gid://shopify/MediaImage/33962969989174",
+        "downloaded_bytes": 1361753,
+        "local_path": "images/terrain-no-01-wallpaper-pack/04-Beige_Topography_Product_Image.png"
+      },
+      {
+        "position": 5,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Petrol-Teal-iPhone-Product.png?v=1795905054",
+        "alt": "iPhone mockup showing Terrain No. 01 petrol teal topographic wallpaper",
+        "width": 2000,
+        "height": 2000,
+        "mime_type": "image/png",
+        "file_size_bytes": 805089,
+        "original_filename": "Petrol-Teal-iPhone-Product.png",
+        "local_filename": "05-Petrol-Teal-iPhone-Product.png",
+        "media_id": "gid://shopify/MediaImage/33962969890870",
+        "downloaded_bytes": 805089,
+        "local_path": "images/terrain-no-01-wallpaper-pack/05-Petrol-Teal-iPhone-Product.png"
+      },
+      {
+        "position": 6,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Charcoal-Black-iPhone-Product.png?v=1795905054",
+        "alt": "iPhone mockup showing Terrain No. 01 charcoal black topographic wallpaper",
+        "width": 2000,
+        "height": 2000,
+        "mime_type": "image/png",
+        "file_size_bytes": 795577,
+        "original_filename": "Charcoal-Black-iPhone-Product.png",
+        "local_filename": "06-Charcoal-Black-iPhone-Product.png",
+        "media_id": "gid://shopify/MediaImage/33962969825334",
+        "downloaded_bytes": 795577,
+        "local_path": "images/terrain-no-01-wallpaper-pack/06-Charcoal-Black-iPhone-Product.png"
+      },
+      {
+        "position": 7,
+        "url": "https://cdn.shopify.com/s/files/1/0763/9492/2038/files/Warm-Beige-iPhone-Product.png?v=1795905054",
+        "alt": "iPhone mockup showing Terrain No. 01 warm beige topographic wallpaper",
+        "width": 2000,
+        "height": 2000,
+        "mime_type": "image/png",
+        "file_size_bytes": 751213,
+        "original_filename": "Warm-Beige-iPhone-Product.png",
+        "local_filename": "07-Warm-Beige-iPhone-Product.png",
+        "media_id": "gid://shopify/MediaImage/33962969858102",
+        "downloaded_bytes": 751213,
+        "local_path": "images/terrain-no-01-wallpaper-pack/07-Warm-Beige-iPhone-Product.png"
+      }
+    ],
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/49211206893622",
+        "title": "Default Title",
+        "sku": null,
+        "price": "2.99",
+        "compare_at_price": null,
+        "position": 1,
+        "selected_options": [
+          {
+            "name": "Title",
+            "value": "Default Title"
+          }
+        ],
+        "requires_shipping": false,
+        "inventory_tracked": false
+      }
+    ],
+    "resolutions": [
+      {
+        "width": 3840,
+        "height": 2160,
+        "source": "description"
+      },
+      {
+        "width": 5120,
+        "height": 2880,
+        "source": "description"
+      },
+      {
+        "width": 5120,
+        "height": 2160,
+        "source": "description"
+      },
+      {
+        "width": 3456,
+        "height": 2234,
+        "source": "description"
+      },
+      {
+        "width": 2560,
+        "height": 1600,
+        "source": "description"
+      },
+      {
+        "label": "4K",
+        "source": "description"
+      },
+      {
+        "label": "5K",
+        "source": "description"
+      },
+      {
+        "label": "Ultrawide",
+        "source": "description"
+      },
+      {
+        "label": "MacBook Pro 16\"",
+        "source": "description"
+      },
+      {
+        "label": "16:10",
+        "source": "description"
+      },
+      {
+        "label": "9:16",
+        "source": "description"
+      }
+    ],
+    "devices": [
+      "desktop",
+      "mobile",
+      "macbook"
+    ],
+    "file_formats": [],
+    "metafields": [
+      {
+        "namespace": "shopify",
+        "key": "wallpaper-theme",
+        "type": "list.metaobject_reference",
+        "value": "[\"gid://shopify/Metaobject/232125038646\"]",
+        "references": [
+          "Abstract"
+        ]
+      },
+      {
+        "namespace": "global",
+        "key": "title_tag",
+        "type": "string",
+        "value": "Terrain No. 01 Wallpaper Pack | Topographic 4K/6K Wallpapers"
+      },
+      {
+        "namespace": "global",
+        "key": "description_tag",
+        "type": "string",
+        "value": "Topographic, map-inspired wallpapers in petrol teal, warm beige, and charcoal black. Desktop and mobile files in high resolution. Instant digital download."
+      }
+    ],
+    "deliverable": {
+      "found_on_disk": false,
+      "reachable_via_api": false,
+      "delivery_app": "Shopify Digital Products",
+      "app_handle": "digital-downloads",
+      "filename": "Terrain-No-1 Wallpaper Pack.zip",
+      "bytes": 99717831
+    }
+  }
+]

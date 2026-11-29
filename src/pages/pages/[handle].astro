@@ -1,0 +1,25 @@
+---
+import Base from "../../layouts/Base.astro";
+import pages from "../../data/pages.json";
+
+export function getStaticPaths() {
+  return pages.map((page) => ({ params: { handle: page.handle }, props: { page } }));
+}
+
+interface PageCopy {
+  handle: string;
+  title: string;
+  html: string;
+  seoTitle: string;
+  seoDescription: string;
+}
+
+const { page } = Astro.props as { page: PageCopy };
+---
+
+<Base title={page.seoTitle} description={page.seoDescription} path={`/pages/${page.handle}`}>
+  <article class="shell section prose">
+    <h1 class="page-title">{page.title}</h1>
+    <div set:html={page.html} />
+  </article>
+</Base>

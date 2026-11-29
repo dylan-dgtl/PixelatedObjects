@@ -1,0 +1,84 @@
+---
+import Base from "../../layouts/Base.astro";
+import ProductCard from "../../components/ProductCard.astro";
+import { FILTERS, catalog } from "../../server/catalog";
+
+const title = "Shop Wallpapers | Pixelated Objects";
+const description = "Premium 4K and 6K digital wallpapers for desktop and mobile. Instant downloads from Pixelated Objects.";
+---
+
+<Base title={title} description={description} path="/shop" image={catalog.products[0]?.ogImage}>
+  <div class="shell section">
+    <p class="eyebrow">The library</p>
+    <div class="section-head">
+      <h1>All packs</h1>
+    </div>
+    <p class="lede">Premium 4K and 6K wallpaper packs for desktop and mobile. Instant digital downloads.</p>
+    <div class="filters" data-filters>
+      <button class="chip" type="button" data-facet="" aria-pressed="true">All</button>
+      {FILTERS.map((filter) => (
+        <button class="chip" type="button" data-facet={filter.id} aria-pressed="false">{filter.label}</button>
+      ))}
+    </div>
+    <p class="fine" data-count>{catalog.products.length} packs</p>
+    <div class="grid" data-grid>
+      {catalog.products.map((product) => <ProductCard product={product} />)}
+    </div>
+    <p class="empty" data-empty hidden>No packs match those filters.</p>
+  </div>
+</Base>
+
+<script>
+  const root = document.querySelector("[data-filters]");
+  const cards = [...document.querySelectorAll("[data-facets]")];
+  const count = document.querySelector("[data-count]");
+  const empty = document.querySelector("[data-empty]");
+  const buttons = [...document.querySelectorAll("[data-facet]")];
+
+  function selected() {
+    return buttons.filter((button) => button.getAttribute("data-facet") && button.getAttribute("aria-pressed") === "true").map((button) => button.getAttribute("data-facet") || "");
+  }
+
+  function apply() {
+    const facets = selected();
+    let visible = 0;
+    for (const card of cards) {
+      const has = new Set((card.getAttribute("data-facets") || "").split(" ").filter(Boolean));
+      const show = facets.every((facet) => has.has(facet));
+      card.hidden = !show;
+      if (show) visible += 1;
+    }
+    if (count) count.textContent = `${visible} pack${visible === 1 ? "" : "s"}`;
+    if (empty) empty.hidden = visible !== 0;
+    const all = buttons.find((button) => button.getAttribute("data-facet") === "");
+    if (all) all.setAttribute("aria-pressed", facets.length ? "false" : "true");
+    const url = new URL(window.location.href);
+    if (facets.length) url.searchParams.set("filter", facets.join(","));
+    else url.searchParams.delete("filter");
+    history.replaceState(null, "", url);
+  }
+
+  const initial = new URLSearchParams(window.location.search).get("filter");
+  if (initial) {
+    const wanted = new Set(initial.split(",").map((item) => item.trim()).filter(Boolean));
+    for (const button of buttons) {
+      const facet = button.getAttribute("data-facet") || "";
+      button.setAttribute("aria-pressed", wanted.has(facet) ? "true" : "false");
+    }
+    apply();
+  }
+
+  root?.addEventListener("click", (event) => {
+    const target = event.target;
+    if (!(target instanceof HTMLButtonElement)) return;
+    const facet = target.getAttribute("data-facet");
+    if (facet === null) return;
+    if (!facet) {
+      for (const button of buttons) button.setAttribute("aria-pressed", button === target ? "true" : "false");
+    } else {
+      const pressed = target.getAttribute("aria-pressed") === "true";
+      target.setAttribute("aria-pressed", pressed ? "false" : "true");
+    }
+    apply();
+  });
+</script>

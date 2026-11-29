@@ -1,0 +1,263 @@
+[
+  {
+    "id": "gid://shopify/Collection/319326322742",
+    "title": "Home page",
+    "handle": "frontpage",
+    "description_html": "",
+    "description_plain": "",
+    "sort_order": "MOST_RELEVANT",
+    "template_suffix": null,
+    "created_at": "1970-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T18:40:25Z",
+    "seo": {
+      "title": "Featured Wallpaper Packs | Elevate Digital Supply",
+      "meta_description": "Featured 4K and 6K desktop and iPhone wallpaper packs from Elevate Digital Supply. Instant digital downloads."
+    },
+    "image": null,
+    "products_count": 6,
+    "products": [
+      {
+        "id": "gid://shopify/Product/9857285292086",
+        "title": "Terrain No. 01 Wallpaper Pack",
+        "handle": "terrain-no-01-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9744890921014",
+        "title": "Metallic Space Mobile Pack",
+        "handle": "metallic-space-mobile-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9576555446326",
+        "title": "Midnight Fuel Wallpaper Pack",
+        "handle": "midnight-fuel-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9402037141558",
+        "title": "Flux Capacitor Wallpaper Pack",
+        "handle": "flux-capacitor-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9391125463094",
+        "title": "Grain Theory Mobile Wallpaper Pack",
+        "handle": "grain-theory-mobile-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9011686506550",
+        "title": "Pastel Waves Wallpaper Pack",
+        "handle": "soft-waves-wallpaper-pack",
+        "status": "ACTIVE"
+      }
+    ],
+    "sources": [
+      {
+        "__typename": "CollectionConditionsSource",
+        "id": "gid://shopify/CollectionConditionsSource/32121684022",
+        "title": "Untitled Source",
+        "description": null
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Collection/319634767926",
+    "title": "Wallpapers",
+    "handle": "wallpapers",
+    "description_html": "<p>Shop premium 4K and 6K wallpaper packs for desktop and mobile. Instant digital downloads designed to elevate every screen.</p>",
+    "description_plain": "Shop premium 4K and 6K wallpaper packs for desktop and mobile. Instant digital downloads designed to elevate every screen.",
+    "sort_order": "CREATED_DESC",
+    "template_suffix": null,
+    "created_at": "1970-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T18:40:25Z",
+    "seo": {
+      "title": "Shop Wallpapers | Elevate Digital Supply",
+      "meta_description": "Premium 4K and 6K digital wallpapers for desktop and mobile. Instant downloads designed to elevate every screen."
+    },
+    "image": null,
+    "products_count": 13,
+    "products": [
+      {
+        "id": "gid://shopify/Product/9857285292086",
+        "title": "Terrain No. 01 Wallpaper Pack",
+        "handle": "terrain-no-01-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9744890921014",
+        "title": "Metallic Space Mobile Pack",
+        "handle": "metallic-space-mobile-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9576555446326",
+        "title": "Midnight Fuel Wallpaper Pack",
+        "handle": "midnight-fuel-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9402037141558",
+        "title": "Flux Capacitor Wallpaper Pack",
+        "handle": "flux-capacitor-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9391125463094",
+        "title": "Grain Theory Mobile Wallpaper Pack",
+        "handle": "grain-theory-mobile-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9364786905142",
+        "title": "iPhone 18 Celebration Dark Mode",
+        "handle": "iphone-18-celebration-dark-mode",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9323635015734",
+        "title": "Woven Happiness Wallpaper Pack",
+        "handle": "woven-happiness-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9289413689398",
+        "title": "Chromatic Fade Wallpaper Pack",
+        "handle": "chromatic-fade-mobile-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9276902703158",
+        "title": "Retro Horizons Mobile Wallpaper Pack",
+        "handle": "retro-horizons-mobile-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9263545057334",
+        "title": "Honeycomb Glow Mobile Pack",
+        "handle": "honeycomb-glow-mobile-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9252991696950",
+        "title": "Tactile Lego Mobile Pack",
+        "handle": "tactile-lego-mobile-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9083633336374",
+        "title": "Quiet Escape Wallpaper Pack",
+        "handle": "quiet-escape-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9011686506550",
+        "title": "Pastel Waves Wallpaper Pack",
+        "handle": "soft-waves-wallpaper-pack",
+        "status": "ACTIVE"
+      }
+    ],
+    "sources": [
+      {
+        "__typename": "CollectionConditionsSource",
+        "id": "gid://shopify/CollectionConditionsSource/32214384694",
+        "title": "",
+        "description": null
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Collection/324205609014",
+    "title": "New Items",
+    "handle": "new-items",
+    "description_html": "<p>The latest wallpaper packs from Elevate Digital Supply, including new 4K and 6K designs for desktop and mobile. Instant digital downloads.</p>",
+    "description_plain": "The latest wallpaper packs from Elevate Digital Supply, including new 4K and 6K designs for desktop and mobile. Instant digital downloads.",
+    "sort_order": "CREATED_DESC",
+    "template_suffix": null,
+    "created_at": "2026-09-15T21:37:03Z",
+    "updated_at": "2026-11-29T18:40:25Z",
+    "seo": {
+      "title": "New Wallpaper Packs | Elevate Digital Supply",
+      "meta_description": "The latest 4K and 6K wallpaper packs from Elevate Digital Supply for desktop and mobile. Fresh designs, instant digital downloads."
+    },
+    "image": null,
+    "products_count": 11,
+    "products": [
+      {
+        "id": "gid://shopify/Product/9857285292086",
+        "title": "Terrain No. 01 Wallpaper Pack",
+        "handle": "terrain-no-01-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9744890921014",
+        "title": "Metallic Space Mobile Pack",
+        "handle": "metallic-space-mobile-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9576555446326",
+        "title": "Midnight Fuel Wallpaper Pack",
+        "handle": "midnight-fuel-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9402037141558",
+        "title": "Flux Capacitor Wallpaper Pack",
+        "handle": "flux-capacitor-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9391125463094",
+        "title": "Grain Theory Mobile Wallpaper Pack",
+        "handle": "grain-theory-mobile-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9364786905142",
+        "title": "iPhone 18 Celebration Dark Mode",
+        "handle": "iphone-18-celebration-dark-mode",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9323635015734",
+        "title": "Woven Happiness Wallpaper Pack",
+        "handle": "woven-happiness-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9289413689398",
+        "title": "Chromatic Fade Wallpaper Pack",
+        "handle": "chromatic-fade-mobile-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9276902703158",
+        "title": "Retro Horizons Mobile Wallpaper Pack",
+        "handle": "retro-horizons-mobile-wallpaper-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9263545057334",
+        "title": "Honeycomb Glow Mobile Pack",
+        "handle": "honeycomb-glow-mobile-pack",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "gid://shopify/Product/9252991696950",
+        "title": "Tactile Lego Mobile Pack",
+        "handle": "tactile-lego-mobile-pack",
+        "status": "ACTIVE"
+      }
+    ],
+    "sources": [
+      {
+        "__typename": "CollectionConditionsSource",
+        "id": "gid://shopify/CollectionConditionsSource/35349168182",
+        "title": "Untitled Source",
+        "description": null
+      }
+    ]
+  }
+]

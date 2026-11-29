@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /checkout/
+Disallow: /api/
+Disallow: /downloads/
+
+Sitemap: https://www.pixelatedobjects.com/sitemap.xml
