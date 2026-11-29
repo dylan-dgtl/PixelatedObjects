@@ -2,7 +2,6 @@ import { getProduct } from "./catalog";
 import { formatBytes, formatCad } from "./money";
 import { escapeHtml } from "./claim";
 import { TokenError, verifyDownloadToken } from "./signing";
-import { MAX_STREAM_BYTES } from "./download";
 
 export function readyPage(token: string | null, secret: string, now = Date.now()): { status: number; html: string } {
   if (!token) return { status: 400, html: shell("Missing download link.", "<p>This page needs a download token.</p>") };
@@ -13,12 +12,8 @@ export function readyPage(token: string | null, secret: string, now = Date.now()
     const filename = claims.filename || product?.filename || "wallpaper-pack.zip";
     const price = product ? formatCad(product.priceCents) : "";
     const size = product?.bytes ? formatBytes(product.bytes) : "";
-    const oversized = (product?.bytes || 0) > MAX_STREAM_BYTES;
     const downloadUrl = `/api/download?token=${encodeURIComponent(token)}`;
-    const sizeNote = oversized
-      ? `<p class="fine">This archive is large. If the download does not start, email <a href="mailto:hello@elevatedm.ca">hello@elevatedm.ca</a> and we will send the file.</p>`
-      : "";
-    const body = `<p class="eyebrow">Download ready</p><h1>${escapeHtml(title)}</h1><p class="meta">${escapeHtml([price, size, filename].filter(Boolean).join(" · "))}</p><p><a class="button" href="${escapeHtml(downloadUrl)}">Download zip</a></p><p class="fine">This link expires ${escapeHtml(new Date(claims.exp * 1000).toUTCString())}. Personal use only.</p>${sizeNote}`;
+    const body = `<p class="eyebrow">Download ready</p><h1>${escapeHtml(title)}</h1><p class="meta">${escapeHtml([price, size, filename].filter(Boolean).join(" · "))}</p><p><a class="button" href="${escapeHtml(downloadUrl)}">Download zip</a></p><p class="fine">This link expires ${escapeHtml(new Date(claims.exp * 1000).toUTCString())}. Personal use only.</p>`;
     return { status: 200, html: shell(title, body) };
   } catch (error) {
     const expired = error instanceof TokenError && error.message === "expired";

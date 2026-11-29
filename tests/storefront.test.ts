@@ -3,7 +3,7 @@ import { describe, it } from "node:test";
 import { catalog, getProduct } from "../src/server/catalog.ts";
 import { claimFree, escapeHtml } from "../src/server/claim.ts";
 import { createCheckout, resolveSiteUrl } from "../src/server/checkout.ts";
-import { MAX_STREAM_BYTES, downloadResponse } from "../src/server/download.ts";
+import { downloadResponse } from "../src/server/download.ts";
 import { readyPage } from "../src/server/download-page.ts";
 import { downloadEmailText, sendDownloadEmail } from "../src/server/email.ts";
 import { checkoutSessionResult, fulfillCheckoutEvent, shouldSendDownloadEmail, type SessionLike } from "../src/server/fulfillment.ts";
@@ -104,25 +104,21 @@ describe("signing and downloads", () => {
     assert.throws(() => verifyDownloadToken(flipped, secret, Math.floor(now / 1000) + 10));
   });
 
-  it("streams a small blob and refuses an oversized one", async () => {
-    const product = getProduct("retro-horizons-mobile-wallpaper-pack");
+  it("streams a pack up to the largest zip", async () => {
+    const product = getProduct("midnight-fuel-wallpaper-pack");
     assert.ok(product);
     const link = buildDownloadLink({ product, secret, siteUrl: "https://www.pixelatedobjects.com", ttlSeconds: SUCCESS_TTL_SECONDS, now });
+    const bytes = 250 * 1024 * 1024;
     const ok = await downloadResponse(link.token, {
       secret,
       now,
-      getBlob: async () => ({ stream: new ReadableStream(), bytes: 1000, filename: product.filename }),
+      getBlob: async () => ({ stream: new ReadableStream(), bytes, filename: product.filename }),
     });
     assert.equal(ok.status, 200);
+    assert.equal(ok.headers.get("content-length"), String(bytes));
     assert.match(ok.headers.get("content-type") || "", /zip/);
     assert.match(ok.headers.get("content-disposition") || "", /attachment/);
-
-    const big = await downloadResponse(link.token, {
-      secret,
-      now,
-      getBlob: async () => ({ stream: new ReadableStream(), bytes: MAX_STREAM_BYTES + 1, filename: product.filename }),
-    });
-    assert.equal(big.status, 413);
+    assert.match(ok.headers.get("cache-control") || "", /no-transform/);
     const missing = await downloadResponse(link.token, { secret, now, getBlob: async () => null });
     assert.equal(missing.status, 404);
     const expired = await downloadResponse(link.token, { secret, now: now + SUCCESS_TTL_SECONDS * 1000 + 5000, getBlob: async () => ({ stream: new ReadableStream(), bytes: 10 }) });
@@ -141,6 +137,7 @@ describe("signing and downloads", () => {
     assert.equal(ready.status, 200);
     assert.match(ready.html, /Download zip/);
     assert.equal(ready.html.includes("<script>"), false);
+    assert.equal(/email us|does not start/i.test(ready.html), false);
   });
 });
 

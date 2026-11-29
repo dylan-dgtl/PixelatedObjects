@@ -1,11 +1,24 @@
 import { json } from "./checkout";
 import { TokenError, verifyDownloadToken } from "./signing";
 
-export const MAX_STREAM_BYTES = 18 * 1024 * 1024;
-
 export function contentDisposition(filename: string): string {
   const ascii = filename.replace(/[^\x20-\x7E]/g, "_").replace(/["\\]/g, "_");
   return `attachment; filename="${ascii}"; filename*=UTF-8''${encodeURIComponent(filename)}`;
+}
+
+export function downloadErrorDocument(message: string, status: number): Response {
+  const safe = message.replace(/[&<>]/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[char] || char);
+  return new Response(
+    `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Download</title><body style="margin:0;min-height:100vh;background:#0e0e0c;color:#f4f1ea;font-family:system-ui;padding:2rem"><p>${safe}</p><p><a style="color:#f4f1ea" href="/shop">Back to the shop</a></p></body></html>`,
+    {
+      status,
+      headers: {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "private, no-store",
+        "x-robots-tag": "noindex",
+      },
+    },
+  );
 }
 
 export async function downloadResponse(
@@ -27,15 +40,10 @@ export async function downloadResponse(
   const blob = await deps.getBlob(claims.key);
   if (!blob?.stream) return json(404, { error: "That file is not in the library yet." });
   const bytes = Number(blob.bytes || 0);
-  if (bytes > MAX_STREAM_BYTES) {
-    return json(413, {
-      error: "This pack is larger than the site can deliver in one download. Email hello@elevatedm.ca and we will send it.",
-    });
-  }
   const headers: Record<string, string> = {
     "content-type": "application/zip",
     "content-disposition": contentDisposition(blob.filename || claims.filename || `${claims.handle}.zip`),
-    "cache-control": "private, no-store",
+    "cache-control": "private, no-store, no-transform",
     "x-content-type-options": "nosniff",
     "x-robots-tag": "noindex",
   };

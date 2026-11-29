@@ -84,7 +84,7 @@ Add `--dry-run` to list files without uploading. Each zip is stored under the ha
 
 Download links are HMAC tokens in `/api/download?token=...`. Success-page links last 24 hours. Email links last 72 hours. The success page can mint a fresh link while the Stripe session stays paid.
 
-**Netlify can only stream 20 MB from a function.** The download function refuses files larger than 18 MB instead of sending a truncated zip. These packs from the Shopify export are under that line: Flux Capacitor (~7 MB), Chromatic Fade (~9 MB), Retro Horizons (~0.6 MB). The other ten archives are larger (Midnight Fuel is about 250 MB). They can be stored in Blobs, and the buyer is told to email hello@elevatedm.ca if the download cannot start. Split a large pack into a zip under 18 MB, or replace the stored file, before relying on the button for that pack.
+`/api/download` is an Edge Function. It checks the token, then streams the zip from Blobs to the browser. A serverless Function cannot deliver these packs: Netlify caps those responses at 20 MB and 60 seconds, and Midnight Fuel is about 250 MB. Edge Functions do not publish a response-body size limit. The documented limits are 50 ms of CPU, which does not include time spent waiting on the blob, and 40 seconds to start sending headers. The function returns the blob’s own stream, so the zip is not loaded into memory first.
 
 ### Forms and free pack
 
