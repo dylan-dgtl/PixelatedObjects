@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { deliverableRequest, parseBlobsContext, readDeliverable } from "../src/server/blobs-download.ts";
+import { edgeDownload, verifyToken } from "../netlify/edge-functions/download.ts";
+import { buildDownloadLink } from "../src/server/signing.ts";
+import { getProduct } from "../src/server/catalog.ts";
 
 const context = {
   siteID: "site-123",
@@ -54,5 +57,28 @@ describe("blob downloads", () => {
       "https://signed.example/object",
     ]);
     assert.equal(result?.bytes, 4);
+  });
+
+  it("accepts a token signed by the checkout function and streams the zip", async () => {
+    const product = getProduct("midnight-fuel-wallpaper-pack");
+    assert.ok(product);
+    const secret = "test-download-secret";
+    const now = Date.now();
+    const link = buildDownloadLink({
+      product,
+      secret,
+      siteUrl: "https://www.pixelatedobjects.com",
+      ttlSeconds: 3600,
+      now,
+    });
+    const claims = await verifyToken(link.token, secret, Math.floor(now / 1000) + 10);
+    assert.equal(claims.handle, product.handle);
+    const raw = encode(context);
+    const response = await edgeDownload(link.token, secret, raw, async () => {
+      return new Response(new Uint8Array([1]), { headers: { "content-length": String(250 * 1024 * 1024) } });
+    });
+    assert.equal(response.status, 200);
+    assert.equal(response.headers.get("content-length"), String(250 * 1024 * 1024));
+    assert.match(response.headers.get("content-disposition") || "", /Midnight-Fuel-Wallpaper\.zip/);
   });
 });
