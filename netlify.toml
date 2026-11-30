@@ -5,13 +5,6 @@
 [build.environment]
   NODE_VERSION = "22"
 
-[context.production.environment]
-  SITE_URL = "https://www.pixelatedobjects.com"
-
-[functions]
-  directory = "netlify/functions"
-  node_bundler = "esbuild"
-
 [[redirects]]
   from = "/collections/wallpapers"
   to = "/shop"
@@ -55,9 +48,3 @@
   for = "/images/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
-
-[[headers]]
-  for = "/checkout/*"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-    Referrer-Policy = "no-referrer"

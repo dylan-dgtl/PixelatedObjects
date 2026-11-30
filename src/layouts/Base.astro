@@ -1,9 +1,6 @@
 ---
 import "@fontsource-variable/instrument-sans/wght.css";
-import "@fontsource/instrument-serif/latin-400.css";
-import "@fontsource/instrument-serif/latin-400-italic.css";
 import "../styles/global.css";
-import Logo from "../components/Logo.astro";
 
 interface Props {
   title: string;
@@ -20,6 +17,13 @@ const canonical = new URL(path, Astro.site);
 const imageUrl = new URL(image, Astro.site);
 const current = Astro.url.pathname.replace(/\/$/, "") || "/";
 const json = jsonLd.map((entry) => JSON.stringify(entry).replace(/</g, "\\u003c"));
+const links = [
+  { href: "/", label: "Home" },
+  { href: "/shop", label: "All packs" },
+  { href: "/shop?filter=new", label: "New" },
+  { href: "/pages/about", label: "About" },
+  { href: "/pages/contact", label: "Contact" },
+];
 ---
 
 <!doctype html>
@@ -44,35 +48,59 @@ const json = jsonLd.map((entry) => JSON.stringify(entry).replace(/</g, "\\u003c"
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#0e0e0c" />
+    <meta name="theme-color" content="#ffffff" />
     {json.map((entry) => <script type="application/ld+json" set:html={entry} />)}
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="logo" href="/"><Logo /> Pixelated Objects</a>
+        <a class="logo" href="/">Pixelated</a>
         <nav class="nav" aria-label="Primary">
-          <a href="/shop" aria-current={current === "/shop" ? "page" : undefined}>Shop</a>
-          <a href="/pages/about" aria-current={current === "/pages/about" ? "page" : undefined}>About</a>
-          <a href="/pages/contact" aria-current={current === "/pages/contact" ? "page" : undefined}>Contact</a>
+          {links.map((link) => (
+            <a href={link.href} aria-current={current === link.href ? "page" : undefined}>{link.label}</a>
+          ))}
         </nav>
+        <details class="mobile-menu">
+          <summary>Menu</summary>
+          <nav aria-label="Mobile">
+            {links.map((link) => <a href={link.href}>{link.label}</a>)}
+          </nav>
+        </details>
       </div>
     </header>
     <main id="main">
       <slot />
     </main>
     <footer class="site-footer">
-      <div class="shell footer-inner">
-        <p>© {new Date().getFullYear()} Pixelated Objects</p>
+      <div class="shell footer-grid">
+        <div>
+          <h2>Notes</h2>
+          <p>New packs and the occasional free download. No account required.</p>
+          <form class="newsletter" name="newsletter" method="POST" action="/pages/message-sent" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="newsletter" />
+            <p class="honeypot"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+            <label class="sr" for="newsletter-email">Email address</label>
+            <input id="newsletter-email" type="email" name="email" required placeholder="Email address" autocomplete="email" />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
         <nav class="footer-links" aria-label="Footer">
           <a href="/shop">All packs</a>
+          <a href="/shop?filter=new">New</a>
           <a href="/pages/about">About</a>
-          <a href="/pages/terms-of-service">Terms</a>
-          <a href="/pages/refund-and-download-policy">Refunds</a>
+          <a href="/pages/terms-of-service">Terms of Service</a>
+          <a href="/pages/refund-and-download-policy">Refund and Download Policy</a>
           <a href="/pages/contact">Contact</a>
-          <a href="mailto:hello@elevatedm.ca">hello@elevatedm.ca</a>
         </nav>
+        <div>
+          <h2>Pixelated Objects</h2>
+          <p>4K and 6K wallpaper packs for phone and desktop. Personal use. Prices in CAD.</p>
+        </div>
+      </div>
+      <div class="shell footer-base">
+        <p>© {new Date().getFullYear()} Pixelated Objects</p>
+        <a href="mailto:hello@elevatedm.ca">hello@elevatedm.ca</a>
       </div>
     </footer>
   </body>

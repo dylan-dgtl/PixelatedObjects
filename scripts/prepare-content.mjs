@@ -122,6 +122,15 @@ async function optimizeImage(buffer, directory, index) {
   return unique;
 }
 
+const catalogPath = join(root, "src/data/catalog.json");
+let previousBuyUrls = {};
+try {
+  const previous = JSON.parse(await readFile(catalogPath, "utf8"));
+  for (const product of previous.products || []) previousBuyUrls[product.handle] = product.buyUrl || "";
+} catch {
+  previousBuyUrls = {};
+}
+
 const catalogProducts = [];
 
 for (const product of products) {
@@ -178,6 +187,7 @@ for (const product of products) {
     priceAmount: Number(product.price.amount).toFixed(2),
     priceCents: toCents(product.price.amount),
     currency: "CAD",
+    buyUrl: previousBuyUrls[product.handle] || "",
     tags: product.tags || [],
     facets: facetsFor(product),
     devices,

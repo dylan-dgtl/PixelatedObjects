@@ -1,15 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
 import ProductCard from "../components/ProductCard.astro";
-import { getFeatured, getProduct } from "../server/catalog";
+import { getFeatured } from "../server/catalog";
 
 const featured = getFeatured();
-const free = getProduct("tactile-lego-mobile-pack");
-const heroA = getProduct("midnight-fuel-wallpaper-pack")?.images[0];
-const heroB = getProduct("terrain-no-01-wallpaper-pack")?.images[0];
-const heroC = getProduct("metallic-space-mobile-pack")?.images[0];
 const title = "Pixelated Objects | 4K and 6K wallpaper packs";
-const description = "Featured 4K and 6K desktop and iPhone wallpaper packs from Pixelated Objects. Instant digital downloads.";
+const description = "Premium 4K and 6K wallpaper packs for desktop and mobile. Instant digital downloads from Pixelated Objects. Prices in CAD.";
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -31,61 +27,23 @@ const jsonLd = [
 <Base title={title} description={description} path="/" image="/images/products/midnight-fuel-wallpaper-pack/og.jpg" jsonLd={jsonLd}>
   <div class="shell">
     <section class="hero">
-      <div>
-        <p class="eyebrow">4K · 6K · Instant download</p>
-        <h1>Wallpaper for the <em>screens you keep</em>.</h1>
-        <p class="lede">Phone and desktop packs from Pixelated Objects. Buy once, download the zip, set it yourself. Priced in CAD. Personal use only.</p>
-        <div class="actions">
-          <a class="button" href="/shop">Shop packs</a>
-          <a class="button button-ghost" href="#free-pack">Get the free pack</a>
-        </div>
-      </div>
-      <div class="mosaic">
-        {heroA && <img class="mosaic-wide" src={heroA.src} srcset={heroA.srcset} sizes="(min-width: 1040px) 40vw, 100vw" width={heroA.width} height={heroA.height} alt={heroA.alt} fetchpriority="high" />}
-        <div class="mosaic-pair">
-          {heroB && <img src={heroB.src} srcset={heroB.srcset} sizes="20vw" width={heroB.width} height={heroB.height} alt={heroB.alt} />}
-          {heroC && <img src={heroC.src} srcset={heroC.srcset} sizes="20vw" width={heroC.width} height={heroC.height} alt={heroC.alt} />}
-        </div>
-      </div>
+      <h1>Wallpapers designed for every screen</h1>
+      <p class="lede">Premium 4K and 6K designs for desktop and mobile, crafted for people who care about the details.</p>
+      <nav class="collections" aria-label="Collections">
+        <a href="/shop">All wallpapers</a>
+        <a href="/shop?filter=new">New items</a>
+        <a href="/shop?filter=desktop">Desktop</a>
+        <a href="/shop?filter=mobile">Mobile</a>
+      </nav>
     </section>
-
     <section class="section" aria-labelledby="featured-heading">
       <div class="section-head">
-        <h2 id="featured-heading">Featured packs</h2>
-        <a href="/shop">All packs</a>
+        <h2 id="featured-heading">Shop all wallpapers</h2>
+        <a href="/shop">View all</a>
       </div>
       <div class="grid">
-        {featured.map((product, index) => <ProductCard product={product} eager={index < 3} />)}
+        {featured.map((product, index) => <ProductCard product={product} eager={index < 4} />)}
       </div>
     </section>
-
-    {free && (
-      <section class="section" id="free-pack">
-        <div class="free-band">
-          {free.images[0] && (
-            <img
-              src={free.images[0].src}
-              srcset={free.images[0].srcset}
-              sizes="(min-width: 720px) 40vw, 100vw"
-              width={free.images[0].width}
-              height={free.images[0].height}
-              alt={free.images[0].alt}
-            />
-          )}
-          <div class="free-copy">
-            <p class="eyebrow">Free pack</p>
-            <h2>{free.title}</h2>
-            <p>Fifteen tactile button-grid wallpapers for iPhone and Android. Leave your email and the download opens on the next page. No payment.</p>
-            <form class="form" method="POST" action="/api/claim-free">
-              <input type="hidden" name="handle" value={free.handle} />
-              <p class="honeypot"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
-              <label>Email <input type="email" name="email" required autocomplete="email" placeholder="you@example.com" /></label>
-              <button class="button" type="submit">Get the download</button>
-              <p class="fine">Personal use only. We use your email to send the link and nothing else.</p>
-            </form>
-          </div>
-        </div>
-      </section>
-    )}
   </div>
 </Base>

@@ -1,0 +1,20 @@
+---
+import { purchaseUrl, type CatalogProduct } from "../server/catalog";
+
+interface Props {
+  product: CatalogProduct;
+}
+const { product } = Astro.props;
+const url = purchaseUrl(product);
+---
+
+<div id="buy">
+  {url ? (
+    <a class="buy-button" href={url} target="_blank" rel="noopener noreferrer">Buy now</a>
+  ) : (
+    <>
+      <a class="buy-button" href="#buy" aria-disabled="true">Buy now</a>
+      <p class="soon">Coming soon</p>
+    </>
+  )}
+</div>

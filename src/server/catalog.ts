@@ -19,6 +19,7 @@ export type CatalogProduct = {
   priceAmount: string;
   priceCents: number;
   currency: "CAD";
+  buyUrl: string;
   tags: string[];
   facets: string[];
   devices: string[];
@@ -41,6 +42,10 @@ export const catalog = catalogJson as CatalogFile;
 
 export function getProduct(handle: string): CatalogProduct | undefined {
   return catalog.products.find((product) => product.handle === handle);
+}
+
+export function purchaseUrl(product: CatalogProduct): string {
+  return product.buyUrl.trim();
 }
 
 export function getFeatured(): CatalogProduct[] {

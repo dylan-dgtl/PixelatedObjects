@@ -16,7 +16,7 @@ const image = product.images[0];
       <img
         src={image.src}
         srcset={image.srcset}
-        sizes="(min-width: 1040px) 30vw, (min-width: 720px) 45vw, 100vw"
+        sizes="(min-width: 900px) 22vw, 46vw"
         width={image.width}
         height={image.height}
         alt={image.alt}
@@ -27,9 +27,6 @@ const image = product.images[0];
   </div>
   <div>
     <h3>{product.title}</h3>
-    <div class="card-row">
-      <span>{product.devices.join(" · ") || "Wallpaper pack"}</span>
-      <span class="price">{formatCad(product.priceCents)}</span>
-    </div>
+    <span class="price">{formatCad(product.priceCents)}</span>
   </div>
 </a>

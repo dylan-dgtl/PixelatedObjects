@@ -8,7 +8,7 @@ export function toCents(amount: string): number {
 
 export function formatCad(cents: number): string {
   if (cents <= 0) return "Free";
-  return `CA$${(cents / 100).toFixed(2)}`;
+  return `$${(cents / 100).toFixed(2)}`;
 }
 
 export function formatBytes(bytes: number): string {

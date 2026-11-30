@@ -1,7 +1,8 @@
 ---
 import Base from "../../layouts/Base.astro";
+import BuyButton from "../../components/BuyButton.astro";
 import InstallFaq from "../../components/InstallFaq.astro";
-import { catalog, type CatalogProduct } from "../../server/catalog";
+import { catalog, purchaseUrl, type CatalogProduct } from "../../server/catalog";
 import { formatBytes, formatCad } from "../../server/money";
 
 export function getStaticPaths() {
@@ -19,6 +20,7 @@ const { product } = Astro.props;
 const image = product.images[0];
 const canonicalPath = `/products/${product.handle}`;
 const site = "https://www.pixelatedobjects.com";
+const buyUrl = purchaseUrl(product);
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -30,7 +32,7 @@ const jsonLd = [
     brand: { "@type": "Brand", name: "Pixelated Objects" },
     offers: {
       "@type": "Offer",
-      url: `${site}${canonicalPath}`,
+      url: buyUrl || `${site}${canonicalPath}`,
       priceCurrency: "CAD",
       price: product.priceAmount,
       availability: "https://schema.org/InStock",
@@ -41,7 +43,7 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Shop", item: `${site}/shop` },
+      { "@type": "ListItem", position: 1, name: "All packs", item: `${site}/shop` },
       { "@type": "ListItem", position: 2, name: product.title, item: `${site}${canonicalPath}` },
     ],
   },
@@ -58,53 +60,35 @@ const size = formatBytes(product.bytes);
   jsonLd={jsonLd}
 >
   <div class="shell product">
-    <div>
-      <div class="gallery" data-gallery>
-        {image && (
-          <div class="gallery-main">
-            <img
-              data-main
-              src={image.src}
-              srcset={image.srcset}
-              sizes="(min-width: 1040px) 58vw, 100vw"
-              width={image.width}
-              height={image.height}
-              alt={image.alt}
-            />
-          </div>
-        )}
-        {product.images.length > 1 && (
-          <div class="thumbs">
-            {product.images.map((item, index) => (
-              <button type="button" aria-label={item.alt} aria-pressed={index === 0 ? "true" : "false"} data-src={item.src} data-srcset={item.srcset} data-alt={item.alt} data-width={item.width} data-height={item.height}>
-                <img src={item.thumb} alt="" width="96" height="96" />
-              </button>
-            ))}
-          </div>
-        )}
-      </div>
+    <div class="gallery" data-gallery>
+      {image && (
+        <div class="gallery-main">
+          <img
+            data-main
+            src={image.src}
+            srcset={image.srcset}
+            sizes="(min-width: 960px) 56vw, 100vw"
+            width={image.width}
+            height={image.height}
+            alt={image.alt}
+          />
+        </div>
+      )}
+      {product.images.length > 1 && (
+        <div class="thumbs">
+          {product.images.map((item, index) => (
+            <button type="button" aria-label={item.alt} aria-pressed={index === 0 ? "true" : "false"} data-src={item.src} data-srcset={item.srcset} data-alt={item.alt} data-width={item.width} data-height={item.height}>
+              <img src={item.thumb} alt="" width="96" height="96" />
+            </button>
+          ))}
+        </div>
+      )}
     </div>
     <div class="buy">
-      <p class="crumbs"><a href="/shop">Shop</a> / {product.title}</p>
+      <p class="crumbs"><a href="/shop">All packs</a> / {product.title}</p>
       <h1>{product.title}</h1>
-      <p class="buy-price">{formatCad(product.priceCents)}</p>
-      <p class="fine">Instant digital download. Personal use only. No physical item is shipped.</p>
-      <p class="notice" data-cancelled hidden>Checkout was cancelled. You have not been charged.</p>
-      <p class="notice error" data-error hidden></p>
-      {product.priceCents === 0 ? (
-        <form class="form" method="POST" action="/api/claim-free">
-          <input type="hidden" name="handle" value={product.handle} />
-          <p class="honeypot"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
-          <label>Email <input type="email" name="email" required autocomplete="email" placeholder="you@example.com" /></label>
-          <button class="button" type="submit">Get the free download</button>
-        </form>
-      ) : (
-        <form class="form" method="POST" action="/api/checkout" data-buy>
-          <input type="hidden" name="handle" value={product.handle} />
-          <button class="button" type="submit">Buy · {formatCad(product.priceCents)}</button>
-          <p class="fine">Checkout is on Stripe, in CAD. Promotion codes work. You’ll get a download link after payment.</p>
-        </form>
-      )}
+      <p class="buy-price">{formatCad(product.priceCents)} <span>CAD</span></p>
+      <BuyButton product={product} />
       <dl class="specs">
         {product.devices.length > 0 && (
           <div>
@@ -124,14 +108,16 @@ const size = formatBytes(product.bytes);
             <dd>{product.fileFormats.join(", ")}</dd>
           </div>
         )}
-        <div>
-          <dt>File</dt>
-          <dd>{product.filename}{size ? ` · ${size}` : ""}</dd>
-        </div>
+        {product.filename && (
+          <div>
+            <dt>File</dt>
+            <dd>{product.filename}{size ? ` · ${size}` : ""}</dd>
+          </div>
+        )}
       </dl>
       <div class="prose" set:html={product.descriptionHtml} />
       <InstallFaq />
-      <p class="fine">Questions or a bad download? See the <a href="/pages/refund-and-download-policy">refund and download policy</a>.</p>
+      <p class="fine">Questions about a download? See the <a href="/pages/refund-and-download-policy">refund and download policy</a>.</p>
     </div>
   </div>
 </Base>
@@ -150,44 +136,5 @@ const size = formatBytes(product.bytes);
     if (button.dataset.height) main.height = Number(button.dataset.height);
     for (const thumb of gallery.querySelectorAll("button")) thumb.setAttribute("aria-pressed", "false");
     button.setAttribute("aria-pressed", "true");
-  });
-
-  const params = new URLSearchParams(window.location.search);
-  const cancelled = document.querySelector("[data-cancelled]");
-  if (params.get("checkout") === "cancelled" && cancelled) cancelled.hidden = false;
-
-  const buy = document.querySelector("[data-buy]");
-  buy?.addEventListener("submit", async (event) => {
-    event.preventDefault();
-    const form = event.currentTarget;
-    if (!(form instanceof HTMLFormElement)) return;
-    const button = form.querySelector("button");
-    const error = document.querySelector("[data-error]");
-    if (button instanceof HTMLButtonElement) button.disabled = true;
-    if (error) error.hidden = true;
-    try {
-      const handle = new FormData(form).get("handle");
-      const response = await fetch("/api/checkout", {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ handle }),
-      });
-      const data = await response.json().catch(() => ({}));
-      if (!response.ok || !data.url) {
-        if (error) {
-          error.textContent = data.error || "Checkout could not start.";
-          error.hidden = false;
-        }
-        if (button instanceof HTMLButtonElement) button.disabled = false;
-        return;
-      }
-      window.location.href = data.url;
-    } catch {
-      if (error) {
-        error.textContent = "Checkout could not start.";
-        error.hidden = false;
-      }
-      if (button instanceof HTMLButtonElement) button.disabled = false;
-    }
   });
 </script>
