@@ -1,0 +1,49 @@
+---
+import Base from "../layouts/Base.astro";
+import ProductCard from "../components/ProductCard.astro";
+import { getFeatured } from "../server/catalog";
+
+const featured = getFeatured();
+const title = "Pixelated Objects | 4K and 6K wallpaper packs";
+const description = "Premium 4K and 6K wallpaper packs for desktop and mobile. Instant digital downloads from Pixelated Objects. Prices in CAD.";
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Pixelated Objects",
+    url: "https://www.pixelatedobjects.com",
+    description,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Pixelated Objects",
+    url: "https://www.pixelatedobjects.com",
+    email: "hello@elevatedm.ca",
+  },
+];
+---
+
+<Base title={title} description={description} path="/" image="/images/products/midnight-fuel-wallpaper-pack/og.jpg" jsonLd={jsonLd}>
+  <div class="shell">
+    <section class="hero">
+      <h1>Wallpapers designed for every screen</h1>
+      <p class="lede">Premium 4K and 6K designs for desktop and mobile, crafted for people who care about the details.</p>
+      <nav class="collections" aria-label="Collections">
+        <a href="/shop">All wallpapers</a>
+        <a href="/shop?filter=new">New items</a>
+        <a href="/shop?filter=desktop">Desktop</a>
+        <a href="/shop?filter=mobile">Mobile</a>
+      </nav>
+    </section>
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="section-head">
+        <h2 id="featured-heading">Shop all wallpapers</h2>
+        <a href="/shop">View all</a>
+      </div>
+      <div class="grid">
+        {featured.map((product, index) => <ProductCard product={product} eager={index < 4} />)}
+      </div>
+    </section>
+  </div>
+</Base>

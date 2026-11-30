@@ -1,0 +1,23 @@
+---
+import Base from "../../layouts/Base.astro";
+
+const title = "Contact | Pixelated Objects";
+const description = "Questions about a Pixelated Objects order or download. Email hello@elevatedm.ca or send a note.";
+---
+
+<Base title={title} description={description} path="/pages/contact">
+  <article class="shell section">
+    <p class="eyebrow">Contact</p>
+    <h1 class="page-title">Write to us.</h1>
+    <p class="lede">Order missing a file, a link that will not open, or a question before you buy. Email <a href="mailto:hello@elevatedm.ca">hello@elevatedm.ca</a> or use the form.</p>
+    <form class="form" name="contact" method="POST" action="/pages/message-sent" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact" />
+      <p class="honeypot"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+      <label>Name <input type="text" name="name" required autocomplete="name" /></label>
+      <label>Email <input type="email" name="email" required autocomplete="email" /></label>
+      <label>Order number <input type="text" name="order-number" autocomplete="off" /></label>
+      <label>Message <textarea name="message" required></textarea></label>
+      <button class="button" type="submit">Send</button>
+    </form>
+  </article>
+</Base>

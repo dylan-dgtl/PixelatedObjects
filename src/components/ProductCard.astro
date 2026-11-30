@@ -1,0 +1,32 @@
+---
+import type { CatalogProduct } from "../server/catalog";
+import { formatCad } from "../server/money";
+
+interface Props {
+  product: CatalogProduct;
+  eager?: boolean;
+}
+const { product, eager = false } = Astro.props;
+const image = product.images[0];
+---
+
+<a class="card" href={`/products/${product.handle}`} data-facets={product.facets.join(" ")}>
+  <div class="card-media">
+    {image && (
+      <img
+        src={image.src}
+        srcset={image.srcset}
+        sizes="(min-width: 900px) 22vw, 46vw"
+        width={image.width}
+        height={image.height}
+        alt={image.alt}
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+      />
+    )}
+  </div>
+  <div>
+    <h3>{product.title}</h3>
+    <span class="price">{formatCad(product.priceCents)}</span>
+  </div>
+</a>
